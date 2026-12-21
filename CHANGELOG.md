@@ -1,6 +1,6 @@
 # Changelog
 
-Notable user-facing changes are recorded here. The Modrinth version history remains the source for downloadable build files.
+Notable user-facing changes are recorded here. Check [Modrinth versions](https://modrinth.com/plugin/carpetfakeplayer/versions) for published files and version-specific metadata.
 
 ## 2.2 — Minecraft 26.3
 
@@ -8,8 +8,8 @@ Notable user-facing changes are recorded here. The Modrinth version history rema
 
 ## 2.1
 
-- Release entry is listed on Modrinth; no detailed change notes were supplied for this version, so no additional changes are claimed here.
+- Published release; no detailed change notes were supplied, so no additional changes are claimed here.
 
 ## Earlier versions
 
-- See the [Modrinth version history](https://modrinth.com/plugin/carpetfakeplayer/versions) for older published files and their metadata.
+- See the [Modrinth version history](https://modrinth.com/plugin/carpetfakeplayer/versions).
