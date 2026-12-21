@@ -6,14 +6,14 @@
 </p>
 
 <p align="center">
-  <a href="https://modrinth.com/plugin/carpetfakeplayers"><img src="https://img.shields.io/modrinth/dt/carpetfakeplayers?logo=modrinth&label=downloads&color=1bd96a" alt="Modrinth downloads"></a>
-  <a href="https://img.shields.io/modrinth/game-versions/carpetfakeplayers"><img src="https://img.shields.io/modrinth/game-versions/carpetfakeplayers?label=Minecraft&color=green" alt="Minecraft versions"></a>
+  <a href="https://modrinth.com/plugin/carpetlikefakeplayers"><img src="https://img.shields.io/modrinth/dt/carpetlikefakeplayers?logo=modrinth&label=downloads&color=1bd96a" alt="Modrinth downloads"></a>
+  <a href="https://img.shields.io/modrinth/game-versions/carpetlikefakeplayers"><img src="https://img.shields.io/modrinth/game-versions/carpetlikefakeplayers?label=Minecraft&color=green" alt="Minecraft versions"></a>
   <a href="https://img.shields.io/badge/platform-Paper%20%7C%20Purpur-blue" alt="Platforms"></a>
   <a href="https://github.com/ZynAyush/CarpetFakePlayers/blob/main/LICENSE.txt"><img src="https://img.shields.io/badge/license-ARR-red" alt="All Rights Reserved"></a>
 </p>
 
 <p align="center">
-  <a href="https://modrinth.com/plugin/carpetfakeplayers"><strong>Download on Modrinth</strong></a> ·
+  <a href="https://modrinth.com/plugin/carpetlikefakeplayers"><strong>Download on Modrinth</strong></a> ·
   <a href="https://github.com/ZynAyush/CarpetFakePlayers/releases">GitHub releases</a> ·
   <a href="https://github.com/ZynAyush/CarpetFakePlayers/issues">Issues</a> ·
   <a href="CHANGELOG.md">Changelog</a>
@@ -47,12 +47,12 @@ Carpet Fake Players is a Paper/Purpur plugin for creating and controlling server
 
 Compatibility is version-specific. Install the build matching your exact Minecraft server version; do not assume that builds are interchangeable. Spigot, standalone Bukkit and Folia are not listed as supported platforms.
 
-For the latest published files and their exact metadata, use the [Modrinth versions page](https://modrinth.com/plugin/carpetfakeplayers/versions).
+For the latest published files and their exact metadata, use the [Modrinth versions page](https://modrinth.com/plugin/carpetlikefakeplayers/versions).
 
 ## Installation
 
 1. Check that your server uses a supported Paper or Purpur version and Java 25.
-2. Download the file matching your exact Minecraft version from [Modrinth](https://modrinth.com/plugin/carpetfakeplayers).
+2. Download the file matching your exact Minecraft version from [Modrinth](https://modrinth.com/plugin/carpetlikefakeplayers).
 3. Stop the server and make a backup.
 4. Place the downloaded JAR in the server's `plugins/` directory.
 5. Start the server and review `plugins/Carpet Fake Players/config.yml`.
