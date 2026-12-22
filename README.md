@@ -7,15 +7,14 @@
 
 <p align="center">
   <a href="https://modrinth.com/plugin/carpetfakeplayers"><img src="https://img.shields.io/modrinth/dt/carpetfakeplayers?logo=modrinth&label=downloads&color=1bd96a" alt="Modrinth downloads"></a>
-  <a href="https://img.shields.io/modrinth/game-versions/carpetfakeplayers"><img src="https://img.shields.io/modrinth/game-versions/carpetfakeplayers?label=Minecraft&color=green" alt="Supported Minecraft versions"></a>
-  <img src="https://img.shields.io/badge/platform-Paper%20%7C%20Purpur-blue" alt="Paper and Purpur">
+    <img src="https://img.shields.io/badge/platform-Paper%20%7C%20Purpur-blue" alt="Paper and Purpur">
   <img src="https://img.shields.io/badge/Java-25-orange" alt="Java 25">
   <a href="LICENSE.txt"><img src="https://img.shields.io/badge/license-ARR-red" alt="All Rights Reserved"></a>
 </p>
 
 <p align="center">
   <a href="https://modrinth.com/plugin/carpetfakeplayers"><strong>Download</strong></a> ·
-  <a href="https://zynayush.github.io/docs/carpet-fake-players/">Documentation</a> ·
+  <a href="https://zynayush.github.io/carpetfakeplayer/">Documentation</a> ·
   <a href="CHANGELOG.md">Changelog</a> ·
   <a href="https://github.com/ZynAyush/CarpetFakePlayers/issues">Issues</a>
 </p>
@@ -38,15 +37,18 @@ Carpet Fake Players is a Paper/Purpur plugin for creating and controlling server
 - **Original bots** — create protected bots and grant or revoke access.
 - **Integrations** — optional LuckPerms and AuthMe compatibility.
 
-## Compatibility
+## Latest release
 
-| Minecraft | Server software | Java | Source |
-|---|---|---:|---|
-| 26.1.x | Paper / Purpur | 25 | [26.1 source](Carpet-Fake-Players-26.1-source/) |
-| 26.2.x | Paper / Purpur | 25 | [26.2 source](Carpet-Fake-Players-26.2-source/) |
-| 26.3.x | Paper / Purpur | 25 | [26.3 source](Carpet-Fake-Players-26.3-source/) |
+**Modrinth Builds — December 21, 2026.** The [GitHub release](https://github.com/ZynAyush/CarpetFakePlayers/releases/tag/modrinth-builds-2026-12-21) bundles the published JAR builds for Minecraft 26.1.x through 26.4.x. Download the ZIP and choose the JAR matching your server version.
 
-Compatibility is version-specific. Install the build matching your exact Minecraft server version. Spigot, standalone Bukkit and Folia are not listed as supported platforms. Check the [Modrinth versions page](https://modrinth.com/plugin/carpetfakeplayers/versions) for published files.
+| Minecraft | Modrinth version |
+|---|---:|
+| 26.4.x | 1.0 |
+| 26.3 | 2.0.1 |
+| 26.2 | 2.0 |
+| 26.1.x | 2.0 |
+
+These are existing published Modrinth binaries bundled for convenience; the archive does not claim they were rebuilt from the current repository source.
 
 ## Installation
 
