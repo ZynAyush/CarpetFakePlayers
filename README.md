@@ -1,157 +1,182 @@
-# Carpet Fake Players
-
-<p align="center">
-  <strong>Server-side fake players for Paper and Purpur.</strong><br>
-  Spawn, manage and control player-like bots with configurable ownership, inventories and actions.
-</p>
-
-<p align="center">
-  <a href="https://modrinth.com/plugin/carpetfakeplayers"><img src="https://img.shields.io/modrinth/dt/carpetfakeplayers?logo=modrinth&label=downloads&color=1bd96a" alt="Modrinth downloads"></a>
-  <a href="https://modrinth.com/plugin/carpetfakeplayers"><img src="https://img.shields.io/modrinth/version/carpetfakeplayers?logo=modrinth&label=latest%20version" alt="Latest Modrinth version"></a>
-  <img src="https://img.shields.io/badge/platform-Paper%20%7C%20Purpur-blue" alt="Paper and Purpur">
-  <img src="https://img.shields.io/badge/Java-25-orange" alt="Java 25">
-  <img src="https://img.shields.io/badge/license-ARR-red" alt="ARR license">
-</p>
-
-<p align="center">
-  <a href="https://modrinth.com/plugin/carpetfakeplayers"><strong>Download on Modrinth</strong></a> ·
-  <a href="https://github.com/ZynAyush/CarpetFakePlayers/releases">GitHub releases</a> ·
-  <a href="https://zynayush.github.io/carpetfakeplayer/">Documentation</a> ·
-  <a href="CHANGELOG.md">Changelog</a> ·
-  <a href="https://github.com/ZynAyush/CarpetFakePlayers/issues">Issues</a>
-</p>
-
----
-
-## Overview
-
-Carpet Fake Players is a Paper/Purpur plugin for creating and controlling server-side fake players. It is designed for server owners who need player-like entities for testing, server workflows and gameplay systems.
-
-## Features
-
-- **Bot management** — spawn, inspect, remove and rejoin fake players.
-- **Ownership and permissions** — players manage their own bots, with configurable limits and administrative controls.
-- **Persistent inventories** — preserve bot inventory data according to the plugin configuration.
-- **Combat actions** — trigger single, continuous or interval-based attacks.
-- **Item usage** — trigger single, continuous or interval-based item-use actions.
-- **Inventory controls** — select hotbar slots, manage offhand items and drop items or inventories.
-- **Skins and behaviour** — apply player-name-based skins, toggle sneaking and configure physics.
-- **Original bots** — create protected bots and grant or revoke access.
-- **Integrations** — optional LuckPerms and AuthMe compatibility.
-
-## Latest release
-
-**Modrinth Builds — December 21, 2026.** The [GitHub release](https://github.com/ZynAyush/CarpetFakePlayers/releases/tag/modrinth-builds-2026-12-21) bundles the published JAR builds for Minecraft 26.1.x through 26.4.x. Download the ZIP and choose the JAR matching your server version.
-
-| Minecraft | Modrinth version |
-|---|---:|
-| 26.4.x | 1.0 |
-| 26.3 | 2.0.1 |
-| 26.2 | 2.0 |
-| 26.1.x | 2.0 |
-
-These are existing published Modrinth binaries bundled for convenience; the archive does not claim they were rebuilt from the current repository source.
-
-## Installation
-
-1. Download the build matching your Minecraft server version from [Modrinth](https://modrinth.com/plugin/carpetfakeplayers).
-2. Stop the server and make a backup.
-3. Place the downloaded JAR in the server's `plugins/` directory.
-4. Start the server and review `plugins/Carpet Fake Players/config.yml`.
-5. Grant players only the permissions they need.
-
-## Commands
-
-The command root is `/bot`.
-
-### Bot management
-
-```text
-/bot spawn [name]
-/bot kill [name|all]
-/bot rejoin [name]
-/bot info <name>
-/bot hotbar <name> <0-8>
-/bot offhand <name> <0-35>
-/bot offhand <name> clear
-/bot drop <name>
-/bot dropstack <name>
-/bot dropinv <name>
-/bot sneak <name> on|off
-/bot skin <name> <player>
-/bot reload
-```
-
-### Attack
-
-```text
-/bot attack <name>
-/bot attack <name> single
-/bot attack <name> continuously
-/bot attack <name> interval <ticks>
-/bot attack <name> stop
-```
-
-### Item use
-
-```text
-/bot use <name>
-/bot use <name> single
-/bot use <name> continuously
-/bot use <name> interval <ticks>
-/bot use <name> stop
-```
-
-Single-action mode is the default for attack and item use. Repeating actions run on the server tick loop. If a player owns exactly one active bot, supported control commands may target it without a name; specify the name when they own multiple bots.
-
-### Original bots
-
-```text
-/bot original spawn <name>
-/bot original grant <player>
-/bot original revoke <player>
-```
-
-## Permissions
-
-| Permission | Purpose | Default |
-|---|---|---|
-| `bot.*` | Parent permission for plugin permissions | false |
-| `bot.admin` | Administrative controls | op |
-| `bot.player` | Normal controls for owned bots | false |
-| `bot.action` | Attack and item-use actions | false |
-| `bot.use` | Standard owned-bot controls | false |
-| `bot.rejoin` | Rejoin the player's own saved bot | false |
-| `bot.kill-other` | Remove another player's bot | op |
-| `bot.original` | Create protected original bots | op |
-| `bot.original.grant` | Grant or revoke original-bot access | op |
-| `bot.reload` | Reload plugin configuration | op |
-| `bot.mine` | Administrator-only mining action | op |
-
-The matching version's `plugin.yml` is the source of truth for available permissions and defaults. Ownership checks still apply.
-
-## Build from source
-
-Each Minecraft target has its own Gradle project. Use JDK 25 and build from the matching directory.
-
-**Windows (example: 26.3)**
-
-```powershell
-cd Carpet-Fake-Players-26.3-source
-.\gradlew.bat clean build
-```
-
-**Linux / macOS**
-
-```bash
-cd Carpet-Fake-Players-26.3-source
-./gradlew clean build
-```
-
-## Support
-
-Use the [GitHub issue tracker](https://github.com/ZynAyush/CarpetFakePlayers/issues) for bug reports and feature requests. Include your Minecraft version, server software, plugin version, Java version, steps to reproduce and relevant logs. Remove secrets and private player data before posting.
-
-## License
-
-**ARR — All Rights Reserved.** See [LICENSE.txt](LICENSE.txt).
+IyBDYXJwZXQgRmFrZSBQbGF5ZXJzCgpDYXJwZXQgRmFrZSBQbGF5ZXJzIGlz
+IGEgUGFwZXIgYW5kIFB1cnB1ciBwbHVnaW4gZm9yIHNwYXduaW5nIGFuZCBt
+YW5hZ2luZyBzZXJ2ZXItc2lkZSBmYWtlIHBsYXllcnMuIFBsYXllcnMgY2Fu
+IG1hbmFnZSBib3RzIHRoZXkgb3duIHdoZW4gZ3JhbnRlZCB0aGUgcmVsZXZh
+bnQgcGVybWlzc2lvbnM7IHNlcnZlciBvcGVyYXRvcnMgcmV0YWluIGFkbWlu
+aXN0cmF0aXZlIGNvbnRyb2xzLgoKPHAgYWxpZ249ImNlbnRlciI+CiAgPGEg
+aHJlZj0iaHR0cHM6Ly9tb2RyaW50aC5jb20vcGx1Z2luL2NhcnBldGZha2Vw
+bGF5ZXIiPjxzdHJvbmc+RG93bmxvYWQgb24gTW9kcmludGg8L3N0cm9uZz48
+L2E+IMK3CiAgPGEgaHJlZj0iaHR0cHM6Ly9naXRodWIuY29tL1p5bkF5dXNo
+L2NhcnBldC1mYWtlLXBsYXllcnMvaXNzdWVzIj5SZXBvcnQgYSBidWc8L2E+
+IMK3CiAgPGEgaHJlZj0iQ0hBTkdFTE9HLm1kIj5DaGFuZ2Vsb2c8L2E+IMK3
+CiAgPGEgaHJlZj0iUk9BRE1BUC5tZCI+Um9hZG1hcDwvYT4KPC9wPgoKfCBQ
+cm9qZWN0IGRldGFpbCB8IFN1cHBvcnQgfAp8LS0tfC0tLXwKfCBTZXJ2ZXIg
+c29mdHdhcmUgfCBQYXBlciBhbmQgUHVycHVyIHwKfCBKYXZhIHwgMjUgfAp8
+IE1pbmVjcmFmdCB8IDI2LjEueCwgMjYuMiwgMjYuMyB8CnwgRG93bmxvYWQg
+fCBbTW9kcmludGggcHJvamVjdF0oaHR0cHM6Ly9tb2RyaW50aC5jb20vcGx1
+Z2luL2NhcnBldGZha2VwbGF5ZXIpIHwKfCBTb3VyY2UgY29kZSB8IFtHaXRI
+dWIgcmVwb3NpdG9yeV0oaHR0cHM6Ly9naXRodWIuY29tL1p5bkF5dXNoL2Nh
+cnBldC1mYWtlLXBsYXllcnMpIHwKCj4gKipVc2UgdGhlIG1hdGNoaW5nIGJ1
+aWxkLioqIFRoZXNlIGJ1aWxkcyB1c2UgdmVyc2lvbi1zcGVjaWZpYyBzZXJ2
+ZXIgaW50ZXJuYWxzLiBJbnN0YWxsIHRoZSBKQVIgZm9yIHlvdXIgZXhhY3Qg
+TWluZWNyYWZ0IHZlcnNpb24uIFNwaWdvdCwgc3RhbmRhbG9uZSBCdWtraXQg
+YW5kIEZvbGlhIGFyZSBub3QgbGlzdGVkIGFzIHN1cHBvcnRlZC4KCiMjIEZl
+YXR1cmVzCgotIFNwYXduIGZha2UgcGxheWVycyBhbmQgYXNzaWduIG93bmVy
+c2hpcC4KLSBDb25maWd1cmUgZ2xvYmFsIGFuZCBwZXItcGxheWVyIGJvdCBs
+aW1pdHMuCi0gU2F2ZSBib3QgaW52ZW50b3JpZXMgYW5kIHJlc3RvcmUgc2F2
+ZWQgYm90cyBhY2NvcmRpbmcgdG8gdGhlIGNvbmZpZ3VyZWQgcmVqb2luIHJ1
+bGVzLgotIENvbnRyb2wgaG90YmFyIHNsb3RzLCBvZmZoYW5kIGl0ZW1zLCBl
+cXVpcG1lbnQgYW5kIHNuZWFraW5nLgotIFJ1biBzaW5nbGUsIGNvbnRpbnVv
+dXMgb3IgaW50ZXJ2YWwtYmFzZWQgYXR0YWNrIGFuZCBpdGVtLXVzZSBhY3Rp
+b25zLgotIEFwcGx5IHNraW5zIHVzaW5nIHBsYXllciBuYW1lcy4KLSBDb25m
+aWd1cmUgZ3Jhdml0eSwgY29sbGlzaW9uLCBrbm9ja2JhY2sgYW5kIGl0ZW0g
+cGlja3VwLgotIE1hbmFnZSBhZG1pbmlzdHJhdG9yLW93bmVkIG9yaWdpbmFs
+IGJvdHMgYW5kIGdyYW50L3Jldm9rZSBhY2Nlc3MuCi0gSW50ZWdyYXRlIHdp
+dGggTHVja1Blcm1zIGFuZCBBdXRoTWUuCgojIyBJbnN0YWxsYXRpb24KCjEu
+IENoZWNrIHlvdXIgc2VydmVyJ3MgTWluZWNyYWZ0IHZlcnNpb24gYW5kIGNv
+bmZpcm0gaXQgaXMgcnVubmluZyBQYXBlciBvciBQdXJwdXIgd2l0aCBKYXZh
+IDI1LgoyLiBPcGVuIHRoZSBbTW9kcmludGggcHJvamVjdF0oaHR0cHM6Ly9t
+b2RyaW50aC5jb20vcGx1Z2luL2NhcnBldGZha2VwbGF5ZXIpIGFuZCBkb3du
+bG9hZCB0aGUgZmlsZSBmb3IgdGhhdCBleGFjdCBNaW5lY3JhZnQgdmVyc2lv
+bi4KMy4gU3RvcCB0aGUgc2VydmVyIGFuZCBtYWtlIGEgYmFja3VwLgo0LiBQ
+bGFjZSB0aGUgZG93bmxvYWRlZCBKQVIgaW4gdGhlIHNlcnZlcidzIGBwbHVn
+aW5zL2AgZGlyZWN0b3J5Lgo1LiBTdGFydCB0aGUgc2VydmVyIGFuZCByZXZp
+ZXcgdGhlIGdlbmVyYXRlZCBgcGx1Z2lucy9DYXJwZXQgRmFrZSBQbGF5ZXJz
+L2NvbmZpZy55bWxgLgo2LiBHcmFudCBwZXJtaXNzaW9ucyBkZWxpYmVyYXRl
+bHkuIFRlc3QgY29uZmlndXJhdGlvbiBjaGFuZ2VzIG9uIGEgc3RhZ2luZyBz
+ZXJ2ZXIgd2hlbiBwb3NzaWJsZS4KCkRvIG5vdCB1c2UgYSBidWlsZCBmb3Ig
+YSBkaWZmZXJlbnQgTWluZWNyYWZ0IHZlcnNpb24uIElmIHN0YXJ0dXAgZmFp
+bHMsIGluY2x1ZGUgdGhlIGZ1bGwgcmVsZXZhbnQgY29uc29sZSBlcnJvciBp
+biBhIFtHaXRIdWIgaXNzdWVdKGh0dHBzOi8vZ2l0aHViLmNvbS9aeW5BeXVz
+aC9jYXJwZXQtZmFrZS1wbGF5ZXJzL2lzc3VlcykuCgojIyBDb21tYW5kcwoK
+VGhlIGNvbW1hbmQgcm9vdCBpcyBgL2JvdGAuCgojIyMgQm90IG1hbmFnZW1l
+bnQKCmBgYHRleHQKL2JvdCBzcGF3biBbbmFtZV0KL2JvdCBraWxsIFtuYW1l
+fGFsbF0KL2JvdCByZWpvaW4gW25hbWVdCi9ib3QgaW5mbyA8bmFtZT4KL2Jv
+dCBob3RiYXIgPG5hbWU+IDwwLTg+Ci9ib3Qgb2ZmaGFuZCA8bmFtZT4gPDAt
+MzU+Ci9ib3Qgb2ZmaGFuZCA8bmFtZT4gY2xlYXIKL2JvdCBkcm9wIDxuYW1l
+PgovYm90IGRyb3BzdGFjayA8bmFtZT4KL2JvdCBkcm9waW52IDxuYW1lPgov
+Ym90IHNuZWFrIDxuYW1lPiBvbnxvZmYKL2JvdCBza2luIDxuYW1lPiA8cGxh
+eWVyPgovYm90IHJlbG9hZApgYGAKCiMjIyBDb21iYXQKCmBgYHRleHQKL2Jv
+dCBhdHRhY2sgPG5hbWU+Ci9ib3QgYXR0YWNrIDxuYW1lPiBzaW5nbGUKL2Jv
+dCBhdHRhY2sgPG5hbWU+IGNvbnRpbnVvdXNseQovYm90IGF0dGFjayA8bmFt
+ZT4gaW50ZXJ2YWwgPHRpY2tzPgovYm90IGF0dGFjayA8bmFtZT4gc3RvcApg
+YGAKCiMjIyBJdGVtIHVzZQoKYGBgdGV4dAovYm90IHVzZSA8bmFtZT4KL2Jv
+dCB1c2UgPG5hbWU+IHNpbmdsZQovYm90IHVzZSA8bmFtZT4gY29udGludW91
+c2x5Ci9ib3QgdXNlIDxuYW1lPiBpbnRlcnZhbCA8dGlja3M+Ci9ib3QgdXNl
+IDxuYW1lPiBzdG9wCmBgYAoKU2luZ2xlLWFjdGlvbiBtb2RlIGlzIHRoZSBk
+ZWZhdWx0IGZvciBhdHRhY2sgYW5kIGl0ZW0gdXNlLiBSZXBlYXRpbmcgYWN0
+aW9ucyBydW4gb24gdGhlIHNlcnZlciB0aWNrIGxvb3AuIElmIGEgcGxheWVy
+IG93bnMgZXhhY3RseSBvbmUgYWN0aXZlIGJvdCwgc3VwcG9ydGVkIGJvdC1j
+b250cm9sIGNvbW1hbmRzIGNhbiB0YXJnZXQgaXQgd2l0aG91dCBhIG5hbWU7
+IHNwZWNpZnkgdGhlIG5hbWUgd2hlbiB0aGV5IG93biBtdWx0aXBsZSBib3Rz
+LgoKIyMjIE9yaWdpbmFsIGJvdHMKCmBgYHRleHQKL2JvdCBvcmlnaW5hbCBz
+cGF3biA8bmFtZT4KL2JvdCBvcmlnaW5hbCBncmFudCA8cGxheWVyPgovYm90
+IG9yaWdpbmFsIHJldm9rZSA8cGxheWVyPgpgYGAKCkNvbW1hbmQgYXZhaWxh
+YmlsaXR5IGNhbiB2YXJ5IGJ5IHZlcnNpb24uIFRoZSB2ZXJzaW9uLXNwZWNp
+ZmljIHNvdXJjZSBSRUFETUUgZmlsZXMgYXJlIHRoZSByZWZlcmVuY2UgZm9y
+IGNvbW1hbmRzIHN1cHBvcnRlZCBieSBlYWNoIGJ1aWxkOgoKLSBbTWluZWNy
+YWZ0IDI2LjEueCBzb3VyY2Ugbm90ZXNdKENhcnBldC1GYWtlLVBsYXllcnMt
+MjYuMS1zb3VyY2UvUkVBRE1FLm1kKQotIFtNaW5lY3JhZnQgMjYuMiBzb3Vy
+Y2Ugbm90ZXNdKENhcnBldC1GYWtlLVBsYXllcnMtMjYuMi1zb3VyY2UvUkVB
+RE1FLm1kKQotIFtNaW5lY3JhZnQgMjYuMyBzb3VyY2Ugbm90ZXNdKENhcnBl
+dC1GYWtlLVBsYXllcnMtMjYuMy1zb3VyY2UvUkVBRE1FLm1kKQoKIyMgUGVy
+bWlzc2lvbnMKCnwgUGVybWlzc2lvbiB8IFB1cnBvc2UgfCBEZWZhdWx0IGlu
+IHBsdWdpbiBtZXRhZGF0YSB8CnwtLS18LS0tfC0tLXwKfCBgYm90LipgIHwg
+UGFyZW50IHBlcm1pc3Npb24gZm9yIGFsbCBwbHVnaW4gcGVybWlzc2lvbnMg
+fCBmYWxzZSB8CnwgYGJvdC5hZG1pbmAgfCBBZG1pbmlzdHJhdGl2ZSBjb250
+cm9scyB8IG9wIHwKfCBgYm90LnBsYXllcmAgfCBOb3JtYWwgY29udHJvbHMg
+Zm9yIGJvdHMgb3duZWQgYnkgdGhlIHBsYXllciB8IGZhbHNlIHwKfCBgYm90
+LmFjdGlvbmAgfCBBdHRhY2sgYW5kIGl0ZW0tdXNlIGFjdGlvbnMgfCBmYWxz
+ZSB8CnwgYGJvdC51c2VgIHwgU3RhbmRhcmQgY29udHJvbHMgZm9yIG93bmVk
+IGJvdHMgfCBmYWxzZSB8CnwgYGJvdC5yZWpvaW5gIHwgUmVqb2luIHRoZSBw
+bGF5ZXIncyBvd24gc2F2ZWQgYm90IHwgZmFsc2UgfAp8IGBib3Qua2lsbC1v
+dGhlcmAgfCBSZW1vdmUgYW5vdGhlciBwbGF5ZXIncyBib3QgfCBvcCB8Cnwg
+YGJvdC5vcmlnaW5hbGAgfCBDcmVhdGUgcHJvdGVjdGVkIG9yaWdpbmFsIGJv
+dHMgfCBvcCB8CnwgYGJvdC5vcmlnaW5hbC5ncmFudGAgfCBHcmFudCBvciBy
+ZXZva2Ugb3JpZ2luYWwtYm90IGFjY2VzcyB0aHJvdWdoIEx1Y2tQZXJtcyB8
+IG9wIHwKfCBgYm90LnJlbG9hZGAgfCBSZWxvYWQgcGx1Z2luIGNvbmZpZ3Vy
+YXRpb24gfCBvcCB8CnwgYGJvdC5taW5lYCB8IEFkbWluaXN0cmF0b3Itb25s
+eSBtaW5pbmcgYWN0aW9uIHwgb3AgfAoKYGJvdC5hZG1pbmAgaW5oZXJpdHMg
+dGhlIGFkbWluaXN0cmF0aXZlIGNoaWxkIHBlcm1pc3Npb25zIGRlY2xhcmVk
+IGluIGBwbHVnaW4ueW1sYC4gYGJvdC5wbGF5ZXJgIGluY2x1ZGVzIHRoZSBu
+b3JtYWwgb3duZWQtYm90IGFuZCByZWpvaW4gcGVybWlzc2lvbnM7IGBib3Qu
+YWN0aW9uYCBpbmNsdWRlcyB0aGUgbm9ybWFsIHVzZSBwZXJtaXNzaW9uLiBP
+d25lcnNoaXAgY2hlY2tzIGFyZSBzZXBhcmF0ZSBmcm9tIHBlcm1pc3Npb24g
+Y2hlY2tzOiBhIGdlbmVyYWwgY29tbWFuZCBwZXJtaXNzaW9uIGRvZXMgbm90
+IGF1dG9tYXRpY2FsbHkgZ3JhbnQgY29udHJvbCBvdmVyIGFub3RoZXIgcGxh
+eWVyJ3MgYm90LiBSZXZpZXcgdGhlIG1hdGNoaW5nIHZlcnNpb24ncyBgcGx1
+Z2luLnltbGAgYmVmb3JlIGFzc2lnbmluZyBwZXJtaXNzaW9ucyBvbiBhIHBy
+b2R1Y3Rpb24gc2VydmVyLgoKIyMgQ29tcGF0aWJpbGl0eQoKfCBNaW5lY3Jh
+ZnQgdmVyc2lvbiB8IFNlcnZlciBzb2Z0d2FyZSB8IEphdmEgfCBTb3VyY2Ug
+Zm9sZGVyIHwKfC0tLXwtLS18LS0tOnwtLS18CnwgMjYuMS54IHwgUGFwZXIg
+LyBQdXJwdXIgfCAyNSB8IGBDYXJwZXQtRmFrZS1QbGF5ZXJzLTI2LjEtc291
+cmNlL2AgfAp8IDI2LjIueCB8IFBhcGVyIC8gUHVycHVyIHwgMjUgfCBgQ2Fy
+cGV0LUZha2UtUGxheWVycy0yNi4yLXNvdXJjZS9gIHwKfCAyNi4zLnggfCBQ
+YXBlciAvIFB1cnB1ciB8IDI1IHwgYENhcnBldC1GYWtlLVBsYXllcnMtMjYu
+My1zb3VyY2UvYCB8CgpUaGUgdmVyc2lvbi1zcGVjaWZpYyBidWlsZHMgdXNl
+IHNlcnZlciBpbnRlcm5hbHMgYW5kIGFyZSBub3QgaW50ZXJjaGFuZ2VhYmxl
+LiBGb2xpYSBhbmQgbm9uLVBhcGVyIHNlcnZlciBpbXBsZW1lbnRhdGlvbnMg
+YXJlIG5vdCBsaXN0ZWQgYXMgc3VwcG9ydGVkLiBDaGVjayB0aGUgW01vZHJp
+bnRoIHZlcnNpb24gbGlzdF0oaHR0cHM6Ly9tb2RyaW50aC5jb20vcGx1Z2lu
+L2NhcnBldGZha2VwbGF5ZXIvdmVyc2lvbnMpIGZvciBjdXJyZW50bHkgcHVi
+bGlzaGVkIGZpbGVzOyBhIHNvdXJjZSBmb2xkZXIgaW4gR2l0SHViIGRvZXMg
+bm90IGJ5IGl0c2VsZiBtZWFuIGEgbWF0Y2hpbmcgcmVsZWFzZSBpcyBwdWJs
+aXNoZWQuCgojIyBCdWlsZCBmcm9tIHNvdXJjZQoKRWFjaCBNaW5lY3JhZnQg
+dGFyZ2V0IGhhcyBhIHNlcGFyYXRlIEdyYWRsZSBwcm9qZWN0LiBVc2UgSkRL
+IDI1IGFuZCBydW4gdGhlIGNvbW1hbmQgZnJvbSB0aGUgbWF0Y2hpbmcgc291
+cmNlIGZvbGRlci4KCldpbmRvd3M6CgpgYGBwb3dlcnNoZWxsCi5cZ3JhZGxl
+dy5iYXQgY2xlYW4gYnVpbGQKYGBgCgpMaW51eC9tYWNPUzoKCmBgYGJhc2gK
+Li9ncmFkbGV3IGNsZWFuIGJ1aWxkCmBgYAoKVGhlIHJlc3VsdGluZyBKQVIg
+aXMgd3JpdHRlbiB0byB0aGF0IHByb2plY3QncyBgYnVpbGQvbGlicy9gIGRp
+cmVjdG9yeS4gQnVpbGQgZWFjaCB2ZXJzaW9uIHNlcGFyYXRlbHkgYW5kIHRl
+c3QgaXQgb24gdGhlIG1hdGNoaW5nIFBhcGVyL1B1cnB1ciB2ZXJzaW9uLiBB
+IHN1Y2Nlc3NmdWwgbG9jYWwgYnVpbGQgaXMgbm90IGEgc3Vic3RpdHV0ZSBm
+b3IgYSBzZXJ2ZXIgY29tcGF0aWJpbGl0eSB0ZXN0LgoKIyMgUmVsZWFzZSB2
+ZXJpZmljYXRpb24KClB1Ymxpc2hlZCBkb3dubG9hZHMgYXJlIGF2YWlsYWJs
+ZSBvbiBbTW9kcmludGhdKGh0dHBzOi8vbW9kcmludGguY29tL3BsdWdpbi9j
+YXJwZXRmYWtlcGxheWVyL3ZlcnNpb25zKS4gR2l0SHViIHJlbGVhc2UgdmVy
+aWZpY2F0aW9uIGlzIGF1dG9tYXRlZCBmb3IgZnV0dXJlIEdpdEh1YiBSZWxl
+YXNlczogdGhlIHdvcmtmbG93IGdlbmVyYXRlcyBTSEEtMjU2IGNoZWNrc3Vt
+cyBmb3IgYXR0YWNoZWQgcmVsZWFzZSBhc3NldHMgYW5kIGNhbiBzdWJtaXQg
+SkFSIGZpbGVzIHRvIFZpcnVzVG90YWwgd2hlbiB0aGUgcmVwb3NpdG9yeSBz
+ZWNyZXQgYFZJUlVTVE9UQUxfQVBJX0tFWWAgaXMgY29uZmlndXJlZC4KCkEg
+Y2hlY2tzdW0gY29uZmlybXMgdGhhdCBhIGZpbGUgbWF0Y2hlcyB0aGUgcHVi
+bGlzaGVkIGRpZ2VzdDsgaXQgZG9lcyBub3QgcHJvdmUgdGhlIGZpbGUgaXMg
+aGFybWxlc3MuIFZpcnVzVG90YWwgcmVzdWx0cyBhcmUgYXV0b21hdGVkIHNp
+Z25hbHMsIG5vdCBhIGd1YXJhbnRlZSBvZiBzYWZldHkuIEEgc2NhbiByZXBv
+cnQgc2hvdWxkIGFsd2F5cyBiZSBjaGVja2VkIGZvciB0aGUgZXhhY3QgZmls
+ZSBoYXNoLiBObyBzY2FuIHNob3VsZCBiZSBkZXNjcmliZWQgYXMgY29tcGxl
+dGVkIHVubGVzcyB0aGUgd29ya2Zsb3cgaGFzIGFjdHVhbGx5IHJ1biBhbmQg
+cHVibGlzaGVkIGl0cyByZXBvcnQuCgojIyBTb3VyY2UgYW5kIGRvd25sb2Fk
+IGxpbmtzCgotIFtHaXRIdWIgc291cmNlIHJlcG9zaXRvcnldKGh0dHBzOi8v
+Z2l0aHViLmNvbS9aeW5BeXVzaC9jYXJwZXQtZmFrZS1wbGF5ZXJzKQotIFtN
+b2RyaW50aCBkb3dubG9hZHMgYW5kIHZlcnNpb24gaGlzdG9yeV0oaHR0cHM6
+Ly9tb2RyaW50aC5jb20vcGx1Z2luL2NhcnBldGZha2VwbGF5ZXIpCi0gW0dp
+dEh1YiBpc3N1ZXNdKGh0dHBzOi8vZ2l0aHViLmNvbS9aeW5BeXVzaC9jYXJw
+ZXQtZmFrZS1wbGF5ZXJzL2lzc3VlcykKClVzZSBHaXRIdWIgZm9yIHNvdXJj
+ZSwgZG9jdW1lbnRhdGlvbiBhbmQgaXNzdWUgdHJhY2tpbmc7IHVzZSBNb2Ry
+aW50aCBmb3IgcHVibGlzaGVkIHBsdWdpbiBkb3dubG9hZHMuIEVhY2ggZnV0
+dXJlIEdpdEh1YiByZWxlYXNlIHNob3VsZCBpZGVudGlmeSBpdHMgbWF0Y2hp
+bmcgc291cmNlIHRhZyBvciBjb21taXQgc28gdXNlcnMgY2FuIHRyYWNlIHRo
+ZSBiaW5hcnkgYmFjayB0byB0aGUgY29kZS4KCiMjIExpY2Vuc2UKCkNhcnBl
+dCBGYWtlIFBsYXllcnMgaXMgKipBbGwgUmlnaHRzIFJlc2VydmVkIChBUlIp
+KiouIENvcHlyaWdodCAoYykgMjAyNiBaeW5BeXVzaC4gTm8gcGVybWlzc2lv
+biBpcyBncmFudGVkIHRvIGNvcHksIG1vZGlmeSwgcmVkaXN0cmlidXRlLCBz
+dWJsaWNlbnNlIG9yIHNlbGwgdGhlIHByb2plY3Qgd2l0aG91dCBwcmlvciB3
+cml0dGVuIHBlcm1pc3Npb24sIGV4Y2VwdCB3aGVyZSBhIHNlcGFyYXRlIHdy
+aXR0ZW4gYWdyZWVtZW50IG9yIGFwcGxpY2FibGUgbGF3IHBlcm1pdHMgaXQu
+IFNlZSBbTElDRU5TRS50eHRdKExJQ0VOU0UudHh0KS4KClRoaXJkLXBhcnR5
+IGNvbXBvbmVudHMgcmVtYWluIHN1YmplY3QgdG8gdGhlaXIgb3duIGxpY2Vu
+c2VzIGFuZCBub3RpY2VzLgoKIyMgQnVnIHJlcG9ydHMgYW5kIGZlZWRiYWNr
+CgpbT3BlbiBhbiBpc3N1ZV0oaHR0cHM6Ly9naXRodWIuY29tL1p5bkF5dXNo
+L2NhcnBldC1mYWtlLXBsYXllcnMvaXNzdWVzL25ldy9jaG9vc2UpIGFuZCBp
+bmNsdWRlOgoKLSBNaW5lY3JhZnQgdmVyc2lvbiBhbmQgUGFwZXIvUHVycHVy
+IGJ1aWxkCi0gUGx1Z2luIHZlcnNpb24gYW5kIEphdmEgdmVyc2lvbgotIFN0
+ZXBzIHRvIHJlcHJvZHVjZSBhbmQgZXhwZWN0ZWQgdnMuIGFjdHVhbCBiZWhh
+dmlvdXIKLSBSZWxldmFudCBjb25maWd1cmF0aW9uIChyZW1vdmUgc2VjcmV0
+cyBhbmQgcHJpdmF0ZSBzZXJ2ZXIgZGV0YWlscykKLSBGdWxsIHJlbGV2YW50
+IGNvbnNvbGUgZXJyb3Igb3Igc3RhY2sgdHJhY2UKLSBPdGhlciBwbHVnaW5z
+IHRoYXQgbWF5IGFmZmVjdCB0aGUgYmVoYXZpb3VyCgpVc2UgdGhlIGZlYXR1
+cmUtcmVxdWVzdCB0ZW1wbGF0ZSBmb3Igc3VnZ2VzdGlvbnMuIFBsZWFzZSBk
+byBub3QgcG9zdCBzZXJ2ZXIgYWRkcmVzc2VzLCBhY2Nlc3MgdG9rZW5zLCBw
+ZXJzb25hbCBpbmZvcm1hdGlvbiBvciBwcml2YXRlIHBsYXllciBkYXRhLg==
