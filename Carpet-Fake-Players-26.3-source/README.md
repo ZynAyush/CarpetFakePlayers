@@ -2,7 +2,7 @@
 
 This folder contains the source for the Minecraft 26.3 build. It targets Paper and Purpur 26.3.x and requires JDK 25.
 
-See the [repository README](../README.md) for the plugin overview, common commands and permissions. Check the [Modrinth page](https://modrinth.com/plugin/carpetfakeplayer) for the latest downloadable release.
+See the [repository README](../README.md) for the plugin overview, common commands and permissions. Download the matching release from [Modrinth](https://modrinth.com/plugin/carpetfakeplayers).
 
 ## Build
 
@@ -40,11 +40,3 @@ The JAR is written to `build/libs/` as `Carpet-Fake-Players-26.3-1.0.0.jar`.
 ```
 
 `single` is the default action mode. Repeating actions run on the server tick loop. If a normal player owns exactly one active bot, bot-control commands can target it without a name. With multiple owned bots, specify the name.
-
-## Commands
-
-The commands supported by this version are listed below.
-
-## Compatibility
-
-Use this build only with Minecraft/Paper 26.3.x. The version-specific server internals are under `src/main/java/dev/zynayush/carpetfakeplayers/nms/`. Paper and Purpur are supported. Folia and non-Paper server implementations are not listed as supported.
