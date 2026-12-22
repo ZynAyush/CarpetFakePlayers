@@ -1,6 +1,6 @@
 # Changelog
 
-Notable user-facing changes are recorded here. Check [Modrinth versions](https://modrinth.com/plugin/carpetfakeplayers/versions) for published files and version-specific metadata.
+Notable user-facing changes are recorded here. Check [Modrinth versions](https://modrinth.com/mod/carpetfakeplayer/versions) for published files and version-specific metadata.
 
 ## 2.2 — Minecraft 26.3
 
@@ -12,4 +12,4 @@ Notable user-facing changes are recorded here. Check [Modrinth versions](https:/
 
 ## Earlier versions
 
-- See the [Modrinth version history](https://modrinth.com/plugin/carpetfakeplayers/versions).
+- See the [Modrinth version history](https://modrinth.com/mod/carpetfakeplayer/versions).

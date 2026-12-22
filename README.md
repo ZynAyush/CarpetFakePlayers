@@ -1,29 +1,25 @@
-# Carpet Fake Players
+## Carpet Fake Players
 
 <p align="center">
   <strong>A server-side fake-player plugin for Paper and Purpur.</strong><br>
-  Spawn and manage fake players with configurable ownership, combat actions, persistent inventories, custom skins and player-like physics.
+  Spawn and manage bots with configurable ownership, combat actions, persistent inventories, custom skins and player-like physics.
 </p>
 
 <p align="center">
-  <a href="https://modrinth.com/mod/carpetfakeplayer"><img src="https://img.shields.io/modrinth/dt/carpetfakeplayer?logo=modrinth&label=downloads&color=1bd96a" alt="Modrinth downloads"></a>
-  <img src="https://img.shields.io/modrinth/game-versions/carpetfakeplayer?label=Minecraft&color=green" alt="Minecraft versions">
-  <img src="https://img.shields.io/badge/platform-Paper%20%7C%20Purpur-blue" alt="Paper and Purpur">
-  <img src="https://img.shields.io/badge/license-ARR-red" alt="All Rights Reserved">
+  <img src="https://img.shields.io/badge/Downloads-Modrinth-1bd96a?logo=modrinth&logoColor=white" alt="Download on Modrinth">
+  <img src="https://img.shields.io/badge/Minecraft-26.1.x%20%7C%2026.2%20%7C%2026.3-3C8527" alt="Minecraft 26.1.x, 26.2 and 26.3">
+  <img src="https://img.shields.io/badge/Platform-Paper%20%7C%20Purpur-blue" alt="Paper and Purpur">
+  <img src="https://img.shields.io/badge/License-ARR-red" alt="All Rights Reserved">
 </p>
 
 <p align="center">
   <a href="https://modrinth.com/mod/carpetfakeplayer"><strong>Download on Modrinth</strong></a> ·
-  <a href="https://github.com/ZynAyush/CarpetFakePlayers">Source</a> ·
+  <a href="https://github.com/ZynAyush/CarpetFakePlayers">GitHub source</a> ·
   <a href="https://github.com/ZynAyush/CarpetFakePlayers/issues">Report an issue</a> ·
   <a href="CHANGELOG.md">Changelog</a>
 </p>
 
 ---
-
-## Overview
-
-Carpet Fake Players lets you create and control server-side fake players on Paper and Purpur servers. Players can manage bots they own when granted the relevant permissions, while server operators retain administrative controls.
 
 ## Features
 
@@ -128,17 +124,15 @@ Set either option to `false` to disable exhaustion from that action.
 
 The matching version's `plugin.yml` is the source of truth for available permissions and defaults. Ownership checks still apply.
 
-## Supported versions
+## Compatibility
 
-- Minecraft 26.1.x
-- Minecraft 26.2
-- Minecraft 26.3
-- Minecraft 26.4.x
+| Minecraft version | Server software | Java | Source |
+|---|---|---:|---|
+| 26.1.x | Paper / Purpur | 25 | [26.1 source](Carpet-Fake-Players-26.1-source/) |
+| 26.2.x | Paper / Purpur | 25 | [26.2 source](Carpet-Fake-Players-26.2-source/) |
+| 26.3.x | Paper / Purpur | 25 | [26.3 source](Carpet-Fake-Players-26.3-source/) |
 
-**Server software:** Paper and Purpur  
-**Java:** 25
-
-Use the build matching your exact Minecraft version. Version-specific builds may not be interchangeable. Check [Modrinth](https://modrinth.com/mod/carpetfakeplayer) for published files and current compatibility.
+Only these three targets are documented in this repository. Use the build matching your exact Minecraft version; version-specific builds are not interchangeable. Check [Modrinth versions](https://modrinth.com/mod/carpetfakeplayer/versions) for currently published downloads.
 
 ## Installation
 
