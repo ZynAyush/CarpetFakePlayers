@@ -2,7 +2,7 @@
 
 This folder contains the source for the Minecraft 26.3 build. It targets Paper and Purpur 26.3.x and requires JDK 25.
 
-See the [repository README](../README.md) for the plugin overview, common commands and permissions. Download the matching release from [Modrinth](https://modrinth.com/plugin/carpetfakeplayers).
+See the [repository README](../README.md) for the plugin overview, common commands and permissions. Download the matching release from [Modrinth](https://modrinth.com/mod/carpetfakeplayer).
 
 ## Build
 
