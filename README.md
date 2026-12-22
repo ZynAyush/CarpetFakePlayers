@@ -1,182 +1,180 @@
-IyBDYXJwZXQgRmFrZSBQbGF5ZXJzCgpDYXJwZXQgRmFrZSBQbGF5ZXJzIGlz
-IGEgUGFwZXIgYW5kIFB1cnB1ciBwbHVnaW4gZm9yIHNwYXduaW5nIGFuZCBt
-YW5hZ2luZyBzZXJ2ZXItc2lkZSBmYWtlIHBsYXllcnMuIFBsYXllcnMgY2Fu
-IG1hbmFnZSBib3RzIHRoZXkgb3duIHdoZW4gZ3JhbnRlZCB0aGUgcmVsZXZh
-bnQgcGVybWlzc2lvbnM7IHNlcnZlciBvcGVyYXRvcnMgcmV0YWluIGFkbWlu
-aXN0cmF0aXZlIGNvbnRyb2xzLgoKPHAgYWxpZ249ImNlbnRlciI+CiAgPGEg
-aHJlZj0iaHR0cHM6Ly9tb2RyaW50aC5jb20vcGx1Z2luL2NhcnBldGZha2Vw
-bGF5ZXIiPjxzdHJvbmc+RG93bmxvYWQgb24gTW9kcmludGg8L3N0cm9uZz48
-L2E+IMK3CiAgPGEgaHJlZj0iaHR0cHM6Ly9naXRodWIuY29tL1p5bkF5dXNo
-L2NhcnBldC1mYWtlLXBsYXllcnMvaXNzdWVzIj5SZXBvcnQgYSBidWc8L2E+
-IMK3CiAgPGEgaHJlZj0iQ0hBTkdFTE9HLm1kIj5DaGFuZ2Vsb2c8L2E+IMK3
-CiAgPGEgaHJlZj0iUk9BRE1BUC5tZCI+Um9hZG1hcDwvYT4KPC9wPgoKfCBQ
-cm9qZWN0IGRldGFpbCB8IFN1cHBvcnQgfAp8LS0tfC0tLXwKfCBTZXJ2ZXIg
-c29mdHdhcmUgfCBQYXBlciBhbmQgUHVycHVyIHwKfCBKYXZhIHwgMjUgfAp8
-IE1pbmVjcmFmdCB8IDI2LjEueCwgMjYuMiwgMjYuMyB8CnwgRG93bmxvYWQg
-fCBbTW9kcmludGggcHJvamVjdF0oaHR0cHM6Ly9tb2RyaW50aC5jb20vcGx1
-Z2luL2NhcnBldGZha2VwbGF5ZXIpIHwKfCBTb3VyY2UgY29kZSB8IFtHaXRI
-dWIgcmVwb3NpdG9yeV0oaHR0cHM6Ly9naXRodWIuY29tL1p5bkF5dXNoL2Nh
-cnBldC1mYWtlLXBsYXllcnMpIHwKCj4gKipVc2UgdGhlIG1hdGNoaW5nIGJ1
-aWxkLioqIFRoZXNlIGJ1aWxkcyB1c2UgdmVyc2lvbi1zcGVjaWZpYyBzZXJ2
-ZXIgaW50ZXJuYWxzLiBJbnN0YWxsIHRoZSBKQVIgZm9yIHlvdXIgZXhhY3Qg
-TWluZWNyYWZ0IHZlcnNpb24uIFNwaWdvdCwgc3RhbmRhbG9uZSBCdWtraXQg
-YW5kIEZvbGlhIGFyZSBub3QgbGlzdGVkIGFzIHN1cHBvcnRlZC4KCiMjIEZl
-YXR1cmVzCgotIFNwYXduIGZha2UgcGxheWVycyBhbmQgYXNzaWduIG93bmVy
-c2hpcC4KLSBDb25maWd1cmUgZ2xvYmFsIGFuZCBwZXItcGxheWVyIGJvdCBs
-aW1pdHMuCi0gU2F2ZSBib3QgaW52ZW50b3JpZXMgYW5kIHJlc3RvcmUgc2F2
-ZWQgYm90cyBhY2NvcmRpbmcgdG8gdGhlIGNvbmZpZ3VyZWQgcmVqb2luIHJ1
-bGVzLgotIENvbnRyb2wgaG90YmFyIHNsb3RzLCBvZmZoYW5kIGl0ZW1zLCBl
-cXVpcG1lbnQgYW5kIHNuZWFraW5nLgotIFJ1biBzaW5nbGUsIGNvbnRpbnVv
-dXMgb3IgaW50ZXJ2YWwtYmFzZWQgYXR0YWNrIGFuZCBpdGVtLXVzZSBhY3Rp
-b25zLgotIEFwcGx5IHNraW5zIHVzaW5nIHBsYXllciBuYW1lcy4KLSBDb25m
-aWd1cmUgZ3Jhdml0eSwgY29sbGlzaW9uLCBrbm9ja2JhY2sgYW5kIGl0ZW0g
-cGlja3VwLgotIE1hbmFnZSBhZG1pbmlzdHJhdG9yLW93bmVkIG9yaWdpbmFs
-IGJvdHMgYW5kIGdyYW50L3Jldm9rZSBhY2Nlc3MuCi0gSW50ZWdyYXRlIHdp
-dGggTHVja1Blcm1zIGFuZCBBdXRoTWUuCgojIyBJbnN0YWxsYXRpb24KCjEu
-IENoZWNrIHlvdXIgc2VydmVyJ3MgTWluZWNyYWZ0IHZlcnNpb24gYW5kIGNv
-bmZpcm0gaXQgaXMgcnVubmluZyBQYXBlciBvciBQdXJwdXIgd2l0aCBKYXZh
-IDI1LgoyLiBPcGVuIHRoZSBbTW9kcmludGggcHJvamVjdF0oaHR0cHM6Ly9t
-b2RyaW50aC5jb20vcGx1Z2luL2NhcnBldGZha2VwbGF5ZXIpIGFuZCBkb3du
-bG9hZCB0aGUgZmlsZSBmb3IgdGhhdCBleGFjdCBNaW5lY3JhZnQgdmVyc2lv
-bi4KMy4gU3RvcCB0aGUgc2VydmVyIGFuZCBtYWtlIGEgYmFja3VwLgo0LiBQ
-bGFjZSB0aGUgZG93bmxvYWRlZCBKQVIgaW4gdGhlIHNlcnZlcidzIGBwbHVn
-aW5zL2AgZGlyZWN0b3J5Lgo1LiBTdGFydCB0aGUgc2VydmVyIGFuZCByZXZp
-ZXcgdGhlIGdlbmVyYXRlZCBgcGx1Z2lucy9DYXJwZXQgRmFrZSBQbGF5ZXJz
-L2NvbmZpZy55bWxgLgo2LiBHcmFudCBwZXJtaXNzaW9ucyBkZWxpYmVyYXRl
-bHkuIFRlc3QgY29uZmlndXJhdGlvbiBjaGFuZ2VzIG9uIGEgc3RhZ2luZyBz
-ZXJ2ZXIgd2hlbiBwb3NzaWJsZS4KCkRvIG5vdCB1c2UgYSBidWlsZCBmb3Ig
-YSBkaWZmZXJlbnQgTWluZWNyYWZ0IHZlcnNpb24uIElmIHN0YXJ0dXAgZmFp
-bHMsIGluY2x1ZGUgdGhlIGZ1bGwgcmVsZXZhbnQgY29uc29sZSBlcnJvciBp
-biBhIFtHaXRIdWIgaXNzdWVdKGh0dHBzOi8vZ2l0aHViLmNvbS9aeW5BeXVz
-aC9jYXJwZXQtZmFrZS1wbGF5ZXJzL2lzc3VlcykuCgojIyBDb21tYW5kcwoK
-VGhlIGNvbW1hbmQgcm9vdCBpcyBgL2JvdGAuCgojIyMgQm90IG1hbmFnZW1l
-bnQKCmBgYHRleHQKL2JvdCBzcGF3biBbbmFtZV0KL2JvdCBraWxsIFtuYW1l
-fGFsbF0KL2JvdCByZWpvaW4gW25hbWVdCi9ib3QgaW5mbyA8bmFtZT4KL2Jv
-dCBob3RiYXIgPG5hbWU+IDwwLTg+Ci9ib3Qgb2ZmaGFuZCA8bmFtZT4gPDAt
-MzU+Ci9ib3Qgb2ZmaGFuZCA8bmFtZT4gY2xlYXIKL2JvdCBkcm9wIDxuYW1l
-PgovYm90IGRyb3BzdGFjayA8bmFtZT4KL2JvdCBkcm9waW52IDxuYW1lPgov
-Ym90IHNuZWFrIDxuYW1lPiBvbnxvZmYKL2JvdCBza2luIDxuYW1lPiA8cGxh
-eWVyPgovYm90IHJlbG9hZApgYGAKCiMjIyBDb21iYXQKCmBgYHRleHQKL2Jv
-dCBhdHRhY2sgPG5hbWU+Ci9ib3QgYXR0YWNrIDxuYW1lPiBzaW5nbGUKL2Jv
-dCBhdHRhY2sgPG5hbWU+IGNvbnRpbnVvdXNseQovYm90IGF0dGFjayA8bmFt
-ZT4gaW50ZXJ2YWwgPHRpY2tzPgovYm90IGF0dGFjayA8bmFtZT4gc3RvcApg
-YGAKCiMjIyBJdGVtIHVzZQoKYGBgdGV4dAovYm90IHVzZSA8bmFtZT4KL2Jv
-dCB1c2UgPG5hbWU+IHNpbmdsZQovYm90IHVzZSA8bmFtZT4gY29udGludW91
-c2x5Ci9ib3QgdXNlIDxuYW1lPiBpbnRlcnZhbCA8dGlja3M+Ci9ib3QgdXNl
-IDxuYW1lPiBzdG9wCmBgYAoKU2luZ2xlLWFjdGlvbiBtb2RlIGlzIHRoZSBk
-ZWZhdWx0IGZvciBhdHRhY2sgYW5kIGl0ZW0gdXNlLiBSZXBlYXRpbmcgYWN0
-aW9ucyBydW4gb24gdGhlIHNlcnZlciB0aWNrIGxvb3AuIElmIGEgcGxheWVy
-IG93bnMgZXhhY3RseSBvbmUgYWN0aXZlIGJvdCwgc3VwcG9ydGVkIGJvdC1j
-b250cm9sIGNvbW1hbmRzIGNhbiB0YXJnZXQgaXQgd2l0aG91dCBhIG5hbWU7
-IHNwZWNpZnkgdGhlIG5hbWUgd2hlbiB0aGV5IG93biBtdWx0aXBsZSBib3Rz
-LgoKIyMjIE9yaWdpbmFsIGJvdHMKCmBgYHRleHQKL2JvdCBvcmlnaW5hbCBz
-cGF3biA8bmFtZT4KL2JvdCBvcmlnaW5hbCBncmFudCA8cGxheWVyPgovYm90
-IG9yaWdpbmFsIHJldm9rZSA8cGxheWVyPgpgYGAKCkNvbW1hbmQgYXZhaWxh
-YmlsaXR5IGNhbiB2YXJ5IGJ5IHZlcnNpb24uIFRoZSB2ZXJzaW9uLXNwZWNp
-ZmljIHNvdXJjZSBSRUFETUUgZmlsZXMgYXJlIHRoZSByZWZlcmVuY2UgZm9y
-IGNvbW1hbmRzIHN1cHBvcnRlZCBieSBlYWNoIGJ1aWxkOgoKLSBbTWluZWNy
-YWZ0IDI2LjEueCBzb3VyY2Ugbm90ZXNdKENhcnBldC1GYWtlLVBsYXllcnMt
-MjYuMS1zb3VyY2UvUkVBRE1FLm1kKQotIFtNaW5lY3JhZnQgMjYuMiBzb3Vy
-Y2Ugbm90ZXNdKENhcnBldC1GYWtlLVBsYXllcnMtMjYuMi1zb3VyY2UvUkVB
-RE1FLm1kKQotIFtNaW5lY3JhZnQgMjYuMyBzb3VyY2Ugbm90ZXNdKENhcnBl
-dC1GYWtlLVBsYXllcnMtMjYuMy1zb3VyY2UvUkVBRE1FLm1kKQoKIyMgUGVy
-bWlzc2lvbnMKCnwgUGVybWlzc2lvbiB8IFB1cnBvc2UgfCBEZWZhdWx0IGlu
-IHBsdWdpbiBtZXRhZGF0YSB8CnwtLS18LS0tfC0tLXwKfCBgYm90LipgIHwg
-UGFyZW50IHBlcm1pc3Npb24gZm9yIGFsbCBwbHVnaW4gcGVybWlzc2lvbnMg
-fCBmYWxzZSB8CnwgYGJvdC5hZG1pbmAgfCBBZG1pbmlzdHJhdGl2ZSBjb250
-cm9scyB8IG9wIHwKfCBgYm90LnBsYXllcmAgfCBOb3JtYWwgY29udHJvbHMg
-Zm9yIGJvdHMgb3duZWQgYnkgdGhlIHBsYXllciB8IGZhbHNlIHwKfCBgYm90
-LmFjdGlvbmAgfCBBdHRhY2sgYW5kIGl0ZW0tdXNlIGFjdGlvbnMgfCBmYWxz
-ZSB8CnwgYGJvdC51c2VgIHwgU3RhbmRhcmQgY29udHJvbHMgZm9yIG93bmVk
-IGJvdHMgfCBmYWxzZSB8CnwgYGJvdC5yZWpvaW5gIHwgUmVqb2luIHRoZSBw
-bGF5ZXIncyBvd24gc2F2ZWQgYm90IHwgZmFsc2UgfAp8IGBib3Qua2lsbC1v
-dGhlcmAgfCBSZW1vdmUgYW5vdGhlciBwbGF5ZXIncyBib3QgfCBvcCB8Cnwg
-YGJvdC5vcmlnaW5hbGAgfCBDcmVhdGUgcHJvdGVjdGVkIG9yaWdpbmFsIGJv
-dHMgfCBvcCB8CnwgYGJvdC5vcmlnaW5hbC5ncmFudGAgfCBHcmFudCBvciBy
-ZXZva2Ugb3JpZ2luYWwtYm90IGFjY2VzcyB0aHJvdWdoIEx1Y2tQZXJtcyB8
-IG9wIHwKfCBgYm90LnJlbG9hZGAgfCBSZWxvYWQgcGx1Z2luIGNvbmZpZ3Vy
-YXRpb24gfCBvcCB8CnwgYGJvdC5taW5lYCB8IEFkbWluaXN0cmF0b3Itb25s
-eSBtaW5pbmcgYWN0aW9uIHwgb3AgfAoKYGJvdC5hZG1pbmAgaW5oZXJpdHMg
-dGhlIGFkbWluaXN0cmF0aXZlIGNoaWxkIHBlcm1pc3Npb25zIGRlY2xhcmVk
-IGluIGBwbHVnaW4ueW1sYC4gYGJvdC5wbGF5ZXJgIGluY2x1ZGVzIHRoZSBu
-b3JtYWwgb3duZWQtYm90IGFuZCByZWpvaW4gcGVybWlzc2lvbnM7IGBib3Qu
-YWN0aW9uYCBpbmNsdWRlcyB0aGUgbm9ybWFsIHVzZSBwZXJtaXNzaW9uLiBP
-d25lcnNoaXAgY2hlY2tzIGFyZSBzZXBhcmF0ZSBmcm9tIHBlcm1pc3Npb24g
-Y2hlY2tzOiBhIGdlbmVyYWwgY29tbWFuZCBwZXJtaXNzaW9uIGRvZXMgbm90
-IGF1dG9tYXRpY2FsbHkgZ3JhbnQgY29udHJvbCBvdmVyIGFub3RoZXIgcGxh
-eWVyJ3MgYm90LiBSZXZpZXcgdGhlIG1hdGNoaW5nIHZlcnNpb24ncyBgcGx1
-Z2luLnltbGAgYmVmb3JlIGFzc2lnbmluZyBwZXJtaXNzaW9ucyBvbiBhIHBy
-b2R1Y3Rpb24gc2VydmVyLgoKIyMgQ29tcGF0aWJpbGl0eQoKfCBNaW5lY3Jh
-ZnQgdmVyc2lvbiB8IFNlcnZlciBzb2Z0d2FyZSB8IEphdmEgfCBTb3VyY2Ug
-Zm9sZGVyIHwKfC0tLXwtLS18LS0tOnwtLS18CnwgMjYuMS54IHwgUGFwZXIg
-LyBQdXJwdXIgfCAyNSB8IGBDYXJwZXQtRmFrZS1QbGF5ZXJzLTI2LjEtc291
-cmNlL2AgfAp8IDI2LjIueCB8IFBhcGVyIC8gUHVycHVyIHwgMjUgfCBgQ2Fy
-cGV0LUZha2UtUGxheWVycy0yNi4yLXNvdXJjZS9gIHwKfCAyNi4zLnggfCBQ
-YXBlciAvIFB1cnB1ciB8IDI1IHwgYENhcnBldC1GYWtlLVBsYXllcnMtMjYu
-My1zb3VyY2UvYCB8CgpUaGUgdmVyc2lvbi1zcGVjaWZpYyBidWlsZHMgdXNl
-IHNlcnZlciBpbnRlcm5hbHMgYW5kIGFyZSBub3QgaW50ZXJjaGFuZ2VhYmxl
-LiBGb2xpYSBhbmQgbm9uLVBhcGVyIHNlcnZlciBpbXBsZW1lbnRhdGlvbnMg
-YXJlIG5vdCBsaXN0ZWQgYXMgc3VwcG9ydGVkLiBDaGVjayB0aGUgW01vZHJp
-bnRoIHZlcnNpb24gbGlzdF0oaHR0cHM6Ly9tb2RyaW50aC5jb20vcGx1Z2lu
-L2NhcnBldGZha2VwbGF5ZXIvdmVyc2lvbnMpIGZvciBjdXJyZW50bHkgcHVi
-bGlzaGVkIGZpbGVzOyBhIHNvdXJjZSBmb2xkZXIgaW4gR2l0SHViIGRvZXMg
-bm90IGJ5IGl0c2VsZiBtZWFuIGEgbWF0Y2hpbmcgcmVsZWFzZSBpcyBwdWJs
-aXNoZWQuCgojIyBCdWlsZCBmcm9tIHNvdXJjZQoKRWFjaCBNaW5lY3JhZnQg
-dGFyZ2V0IGhhcyBhIHNlcGFyYXRlIEdyYWRsZSBwcm9qZWN0LiBVc2UgSkRL
-IDI1IGFuZCBydW4gdGhlIGNvbW1hbmQgZnJvbSB0aGUgbWF0Y2hpbmcgc291
-cmNlIGZvbGRlci4KCldpbmRvd3M6CgpgYGBwb3dlcnNoZWxsCi5cZ3JhZGxl
-dy5iYXQgY2xlYW4gYnVpbGQKYGBgCgpMaW51eC9tYWNPUzoKCmBgYGJhc2gK
-Li9ncmFkbGV3IGNsZWFuIGJ1aWxkCmBgYAoKVGhlIHJlc3VsdGluZyBKQVIg
-aXMgd3JpdHRlbiB0byB0aGF0IHByb2plY3QncyBgYnVpbGQvbGlicy9gIGRp
-cmVjdG9yeS4gQnVpbGQgZWFjaCB2ZXJzaW9uIHNlcGFyYXRlbHkgYW5kIHRl
-c3QgaXQgb24gdGhlIG1hdGNoaW5nIFBhcGVyL1B1cnB1ciB2ZXJzaW9uLiBB
-IHN1Y2Nlc3NmdWwgbG9jYWwgYnVpbGQgaXMgbm90IGEgc3Vic3RpdHV0ZSBm
-b3IgYSBzZXJ2ZXIgY29tcGF0aWJpbGl0eSB0ZXN0LgoKIyMgUmVsZWFzZSB2
-ZXJpZmljYXRpb24KClB1Ymxpc2hlZCBkb3dubG9hZHMgYXJlIGF2YWlsYWJs
-ZSBvbiBbTW9kcmludGhdKGh0dHBzOi8vbW9kcmludGguY29tL3BsdWdpbi9j
-YXJwZXRmYWtlcGxheWVyL3ZlcnNpb25zKS4gR2l0SHViIHJlbGVhc2UgdmVy
-aWZpY2F0aW9uIGlzIGF1dG9tYXRlZCBmb3IgZnV0dXJlIEdpdEh1YiBSZWxl
-YXNlczogdGhlIHdvcmtmbG93IGdlbmVyYXRlcyBTSEEtMjU2IGNoZWNrc3Vt
-cyBmb3IgYXR0YWNoZWQgcmVsZWFzZSBhc3NldHMgYW5kIGNhbiBzdWJtaXQg
-SkFSIGZpbGVzIHRvIFZpcnVzVG90YWwgd2hlbiB0aGUgcmVwb3NpdG9yeSBz
-ZWNyZXQgYFZJUlVTVE9UQUxfQVBJX0tFWWAgaXMgY29uZmlndXJlZC4KCkEg
-Y2hlY2tzdW0gY29uZmlybXMgdGhhdCBhIGZpbGUgbWF0Y2hlcyB0aGUgcHVi
-bGlzaGVkIGRpZ2VzdDsgaXQgZG9lcyBub3QgcHJvdmUgdGhlIGZpbGUgaXMg
-aGFybWxlc3MuIFZpcnVzVG90YWwgcmVzdWx0cyBhcmUgYXV0b21hdGVkIHNp
-Z25hbHMsIG5vdCBhIGd1YXJhbnRlZSBvZiBzYWZldHkuIEEgc2NhbiByZXBv
-cnQgc2hvdWxkIGFsd2F5cyBiZSBjaGVja2VkIGZvciB0aGUgZXhhY3QgZmls
-ZSBoYXNoLiBObyBzY2FuIHNob3VsZCBiZSBkZXNjcmliZWQgYXMgY29tcGxl
-dGVkIHVubGVzcyB0aGUgd29ya2Zsb3cgaGFzIGFjdHVhbGx5IHJ1biBhbmQg
-cHVibGlzaGVkIGl0cyByZXBvcnQuCgojIyBTb3VyY2UgYW5kIGRvd25sb2Fk
-IGxpbmtzCgotIFtHaXRIdWIgc291cmNlIHJlcG9zaXRvcnldKGh0dHBzOi8v
-Z2l0aHViLmNvbS9aeW5BeXVzaC9jYXJwZXQtZmFrZS1wbGF5ZXJzKQotIFtN
-b2RyaW50aCBkb3dubG9hZHMgYW5kIHZlcnNpb24gaGlzdG9yeV0oaHR0cHM6
-Ly9tb2RyaW50aC5jb20vcGx1Z2luL2NhcnBldGZha2VwbGF5ZXIpCi0gW0dp
-dEh1YiBpc3N1ZXNdKGh0dHBzOi8vZ2l0aHViLmNvbS9aeW5BeXVzaC9jYXJw
-ZXQtZmFrZS1wbGF5ZXJzL2lzc3VlcykKClVzZSBHaXRIdWIgZm9yIHNvdXJj
-ZSwgZG9jdW1lbnRhdGlvbiBhbmQgaXNzdWUgdHJhY2tpbmc7IHVzZSBNb2Ry
-aW50aCBmb3IgcHVibGlzaGVkIHBsdWdpbiBkb3dubG9hZHMuIEVhY2ggZnV0
-dXJlIEdpdEh1YiByZWxlYXNlIHNob3VsZCBpZGVudGlmeSBpdHMgbWF0Y2hp
-bmcgc291cmNlIHRhZyBvciBjb21taXQgc28gdXNlcnMgY2FuIHRyYWNlIHRo
-ZSBiaW5hcnkgYmFjayB0byB0aGUgY29kZS4KCiMjIExpY2Vuc2UKCkNhcnBl
-dCBGYWtlIFBsYXllcnMgaXMgKipBbGwgUmlnaHRzIFJlc2VydmVkIChBUlIp
-KiouIENvcHlyaWdodCAoYykgMjAyNiBaeW5BeXVzaC4gTm8gcGVybWlzc2lv
-biBpcyBncmFudGVkIHRvIGNvcHksIG1vZGlmeSwgcmVkaXN0cmlidXRlLCBz
-dWJsaWNlbnNlIG9yIHNlbGwgdGhlIHByb2plY3Qgd2l0aG91dCBwcmlvciB3
-cml0dGVuIHBlcm1pc3Npb24sIGV4Y2VwdCB3aGVyZSBhIHNlcGFyYXRlIHdy
-aXR0ZW4gYWdyZWVtZW50IG9yIGFwcGxpY2FibGUgbGF3IHBlcm1pdHMgaXQu
-IFNlZSBbTElDRU5TRS50eHRdKExJQ0VOU0UudHh0KS4KClRoaXJkLXBhcnR5
-IGNvbXBvbmVudHMgcmVtYWluIHN1YmplY3QgdG8gdGhlaXIgb3duIGxpY2Vu
-c2VzIGFuZCBub3RpY2VzLgoKIyMgQnVnIHJlcG9ydHMgYW5kIGZlZWRiYWNr
-CgpbT3BlbiBhbiBpc3N1ZV0oaHR0cHM6Ly9naXRodWIuY29tL1p5bkF5dXNo
-L2NhcnBldC1mYWtlLXBsYXllcnMvaXNzdWVzL25ldy9jaG9vc2UpIGFuZCBp
-bmNsdWRlOgoKLSBNaW5lY3JhZnQgdmVyc2lvbiBhbmQgUGFwZXIvUHVycHVy
-IGJ1aWxkCi0gUGx1Z2luIHZlcnNpb24gYW5kIEphdmEgdmVyc2lvbgotIFN0
-ZXBzIHRvIHJlcHJvZHVjZSBhbmQgZXhwZWN0ZWQgdnMuIGFjdHVhbCBiZWhh
-dmlvdXIKLSBSZWxldmFudCBjb25maWd1cmF0aW9uIChyZW1vdmUgc2VjcmV0
-cyBhbmQgcHJpdmF0ZSBzZXJ2ZXIgZGV0YWlscykKLSBGdWxsIHJlbGV2YW50
-IGNvbnNvbGUgZXJyb3Igb3Igc3RhY2sgdHJhY2UKLSBPdGhlciBwbHVnaW5z
-IHRoYXQgbWF5IGFmZmVjdCB0aGUgYmVoYXZpb3VyCgpVc2UgdGhlIGZlYXR1
-cmUtcmVxdWVzdCB0ZW1wbGF0ZSBmb3Igc3VnZ2VzdGlvbnMuIFBsZWFzZSBk
-byBub3QgcG9zdCBzZXJ2ZXIgYWRkcmVzc2VzLCBhY2Nlc3MgdG9rZW5zLCBw
-ZXJzb25hbCBpbmZvcm1hdGlvbiBvciBwcml2YXRlIHBsYXllciBkYXRhLg==
+# Carpet Fake Players
+
+Carpet Fake Players is a Paper and Purpur plugin for spawning and managing server-side fake players. Players can manage bots they own when granted the relevant permissions; server operators retain administrative controls.
+
+<p align="center">
+  <a href="https://modrinth.com/plugin/carpetfakeplayer"><strong>Download on Modrinth</strong></a> ·
+  <a href="https://github.com/ZynAyush/carpet-fake-players/issues">Report a bug</a> ·
+  <a href="CHANGELOG.md">Changelog</a> ·
+  <a href="ROADMAP.md">Roadmap</a>
+</p>
+
+| Project detail | Support |
+|---|---|
+| Server software | Paper and Purpur |
+| Java | 25 |
+| Minecraft | 26.1.x, 26.2, 26.3 |
+| Download | [Modrinth project](https://modrinth.com/plugin/carpetfakeplayer) |
+| Source code | [GitHub repository](https://github.com/ZynAyush/carpet-fake-players) |
+
+> **Use the matching build.** These builds use version-specific server internals. Install the JAR for your exact Minecraft version. Spigot, standalone Bukkit and Folia are not listed as supported.
+
+## Features
+
+- Spawn fake players and assign ownership.
+- Configure global and per-player bot limits.
+- Save bot inventories and restore saved bots according to the configured rejoin rules.
+- Control hotbar slots, offhand items, equipment and sneaking.
+- Run single, continuous or interval-based attack and item-use actions.
+- Apply skins using player names.
+- Configure gravity, collision, knockback and item pickup.
+- Manage administrator-owned original bots and grant/revoke access.
+- Integrate with LuckPerms and AuthMe.
+
+## Installation
+
+1. Check your server's Minecraft version and confirm it is running Paper or Purpur with Java 25.
+2. Open the [Modrinth project](https://modrinth.com/plugin/carpetfakeplayer) and download the file for that exact Minecraft version.
+3. Stop the server and make a backup.
+4. Place the downloaded JAR in the server's `plugins/` directory.
+5. Start the server and review the generated `plugins/Carpet Fake Players/config.yml`.
+6. Grant permissions deliberately. Test configuration changes on a staging server when possible.
+
+Do not use a build for a different Minecraft version. If startup fails, include the full relevant console error in a [GitHub issue](https://github.com/ZynAyush/carpet-fake-players/issues).
+
+## Commands
+
+The command root is `/bot`.
+
+### Bot management
+
+```text
+/bot spawn [name]
+/bot kill [name|all]
+/bot rejoin [name]
+/bot info <name>
+/bot hotbar <name> <0-8>
+/bot offhand <name> <0-35>
+/bot offhand <name> clear
+/bot drop <name>
+/bot dropstack <name>
+/bot dropinv <name>
+/bot sneak <name> on|off
+/bot skin <name> <player>
+/bot reload
+```
+
+### Combat
+
+```text
+/bot attack <name>
+/bot attack <name> single
+/bot attack <name> continuously
+/bot attack <name> interval <ticks>
+/bot attack <name> stop
+```
+
+### Item use
+
+```text
+/bot use <name>
+/bot use <name> single
+/bot use <name> continuously
+/bot use <name> interval <ticks>
+/bot use <name> stop
+```
+
+Single-action mode is the default for attack and item use. Repeating actions run on the server tick loop. If a player owns exactly one active bot, supported bot-control commands can target it without a name; specify the name when they own multiple bots.
+
+### Original bots
+
+```text
+/bot original spawn <name>
+/bot original grant <player>
+/bot original revoke <player>
+```
+
+Command availability can vary by version. The version-specific source README files are the reference for commands supported by each build:
+
+- [Minecraft 26.1.x source notes](Carpet-Fake-Players-26.1-source/README.md)
+- [Minecraft 26.2 source notes](Carpet-Fake-Players-26.2-source/README.md)
+- [Minecraft 26.3 source notes](Carpet-Fake-Players-26.3-source/README.md)
+
+## Permissions
+
+| Permission | Purpose | Default in plugin metadata |
+|---|---|---|
+| `bot.*` | Parent permission for all plugin permissions | false |
+| `bot.admin` | Administrative controls | op |
+| `bot.player` | Normal controls for bots owned by the player | false |
+| `bot.action` | Attack and item-use actions | false |
+| `bot.use` | Standard controls for owned bots | false |
+| `bot.rejoin` | Rejoin the player's own saved bot | false |
+| `bot.kill-other` | Remove another player's bot | op |
+| `bot.original` | Create protected original bots | op |
+| `bot.original.grant` | Grant or revoke original-bot access through LuckPerms | op |
+| `bot.reload` | Reload plugin configuration | op |
+| `bot.mine` | Administrator-only mining action | op |
+
+`bot.admin` inherits the administrative child permissions declared in `plugin.yml`. `bot.player` includes the normal owned-bot and rejoin permissions; `bot.action` includes the normal use permission. Ownership checks are separate from permission checks: a general command permission does not automatically grant control over another player's bot. Review the matching version's `plugin.yml` before assigning permissions on a production server.
+
+## Compatibility
+
+| Minecraft version | Server software | Java | Source folder |
+|---|---|---:|---|
+| 26.1.x | Paper / Purpur | 25 | `Carpet-Fake-Players-26.1-source/` |
+| 26.2.x | Paper / Purpur | 25 | `Carpet-Fake-Players-26.2-source/` |
+| 26.3.x | Paper / Purpur | 25 | `Carpet-Fake-Players-26.3-source/` |
+
+The version-specific builds use server internals and are not interchangeable. Folia and non-Paper server implementations are not listed as supported. Check the [Modrinth version list](https://modrinth.com/plugin/carpetfakeplayer/versions) for currently published files; a source folder in GitHub does not by itself mean a matching release is published.
+
+## Build from source
+
+Each Minecraft target has a separate Gradle project. Use JDK 25 and run the command from the matching source folder.
+
+Windows:
+
+```powershell
+.\gradlew.bat clean build
+```
+
+Linux/macOS:
+
+```bash
+./gradlew clean build
+```
+
+The resulting JAR is written to that project's `build/libs/` directory. Build each version separately and test it on the matching Paper/Purpur version. A successful local build is not a substitute for a server compatibility test.
+
+## Release verification
+
+Published downloads are available on [Modrinth](https://modrinth.com/plugin/carpetfakeplayer/versions). GitHub release verification is automated for future GitHub Releases: the workflow generates SHA-256 checksums for attached release assets and can submit JAR files to VirusTotal when the repository secret `VIRUSTOTAL_API_KEY` is configured.
+
+A checksum confirms that a file matches the published digest; it does not prove the file is harmless. VirusTotal results are automated signals, not a guarantee of safety. A scan report should always be checked for the exact file hash. No scan should be described as completed unless the workflow has actually run and published its report.
+
+## Source and download links
+
+- [GitHub source repository](https://github.com/ZynAyush/carpet-fake-players)
+- [Modrinth downloads and version history](https://modrinth.com/plugin/carpetfakeplayer)
+- [GitHub issues](https://github.com/ZynAyush/carpet-fake-players/issues)
+
+Use GitHub for source, documentation and issue tracking; use Modrinth for published plugin downloads. Each future GitHub release should identify its matching source tag or commit so users can trace the binary back to the code.
+
+## License
+
+Carpet Fake Players is **All Rights Reserved (ARR)**. Copyright (c) 2026 ZynAyush. No permission is granted to copy, modify, redistribute, sublicense or sell the project without prior written permission, except where a separate written agreement or applicable law permits it. See [LICENSE.txt](LICENSE.txt).
+
+Third-party components remain subject to their own licenses and notices.
+
+## Bug reports and feedback
+
+[Open an issue](https://github.com/ZynAyush/carpet-fake-players/issues/new/choose) and include:
+
+- Minecraft version and Paper/Purpur build
+- Plugin version and Java version
+- Steps to reproduce and expected vs. actual behaviour
+- Relevant configuration (remove secrets and private server details)
+- Full relevant console error or stack trace
+- Other plugins that may affect the behaviour
+
+Use the feature-request template for suggestions. Please do not post server addresses, access tokens, personal information or private player data.
