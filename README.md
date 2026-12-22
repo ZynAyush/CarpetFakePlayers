@@ -6,14 +6,14 @@
 </p>
 
 <p align="center">
-  <a href="https://modrinth.com/plugin/carpetfakeplayer"><img src="https://img.shields.io/modrinth/dt/carpetfakeplayer?logo=modrinth&label=downloads&color=1bd96a" alt="Modrinth downloads"></a>
-  <img src="https://img.shields.io/modrinth/game-versions/carpetfakeplayer?label=Minecraft&color=green" alt="Minecraft versions">
+  <a href="https://modrinth.com/plugin/carpetfakeplayers"><img src="https://img.shields.io/modrinth/dt/carpetfakeplayers?logo=modrinth&label=downloads&color=1bd96a" alt="Modrinth downloads"></a>
+  <img src="https://img.shields.io/modrinth/game-versions/carpetfakeplayers?label=Minecraft&color=green" alt="Minecraft versions">
   <img src="https://img.shields.io/badge/platform-Paper%20%7C%20Purpur-blue" alt="Paper and Purpur">
   <img src="https://img.shields.io/badge/license-ARR-red" alt="All Rights Reserved">
 </p>
 
 <p align="center">
-  <a href="https://modrinth.com/plugin/carpetfakeplayer"><strong>Download on Modrinth</strong></a> ·
+  <a href="https://modrinth.com/plugin/carpetfakeplayers"><strong>Download on Modrinth</strong></a> ·
   <a href="https://github.com/ZynAyush/CarpetFakePlayers">Source</a> ·
   <a href="https://github.com/ZynAyush/CarpetFakePlayers/issues">Report an issue</a> ·
   <a href="CHANGELOG.md">Changelog</a>
@@ -138,12 +138,12 @@ The matching version's `plugin.yml` is the source of truth for available permiss
 **Server software:** Paper and Purpur  
 **Java:** 25
 
-Use the build matching your exact Minecraft version. Version-specific builds may not be interchangeable. Check [Modrinth](https://modrinth.com/plugin/carpetfakeplayer) for published files and current compatibility.
+Use the build matching your exact Minecraft version. Version-specific builds may not be interchangeable. Check [Modrinth](https://modrinth.com/plugin/carpetfakeplayers) for published files and current compatibility.
 
 ## Installation
 
 1. Check your Minecraft version and confirm your server runs Paper or Purpur with Java 25.
-2. Download the matching file from [Modrinth](https://modrinth.com/plugin/carpetfakeplayer).
+2. Download the matching file from [Modrinth](https://modrinth.com/plugin/carpetfakeplayers).
 3. Stop the server and make a backup.
 4. Place the plugin JAR in the server's `plugins/` directory.
 5. Start the server and configure the generated `config.yml`.
