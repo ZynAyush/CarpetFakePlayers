@@ -7,7 +7,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Downloads-Modrinth-1bd96a?logo=modrinth&logoColor=white" alt="Download on Modrinth">
-  <img src="https://img.shields.io/badge/Minecraft-26.1.x%20%7C%2026.2%20%7C%2026.3-3C8527" alt="Minecraft 26.1.x, 26.2 and 26.3">
+  <img src="https://img.shields.io/badge/Minecraft-26.1.x%20%7C%2026.2%20%7C%2026.3%20%7C%2026.4-3C8527" alt="Minecraft 26.1.x, 26.2, 26.3 and 26.4">
   <img src="https://img.shields.io/badge/Platform-Paper%20%7C%20Purpur-blue" alt="Paper and Purpur">
   <img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="MIT License">
 </p>
@@ -131,8 +131,9 @@ The matching version's `plugin.yml` is the source of truth for available permiss
 | 26.1.x | Paper / Purpur | 25 | [26.1 source](Carpet-Fake-Players-26.1-source/) |
 | 26.2.x | Paper / Purpur | 25 | [26.2 source](Carpet-Fake-Players-26.2-source/) |
 | 26.3.x | Paper / Purpur | 25 | [26.3 source](Carpet-Fake-Players-26.3-source/) |
+| 26.4.x | Paper / Purpur | 25 | 26.4 source archive pending upload |
 
-Only these three targets are documented in this repository. Use the build matching your exact Minecraft version; version-specific builds are not interchangeable. Check [Modrinth versions](https://modrinth.com/mod/carpetfakeplayer/versions) for currently published downloads.
+The 26.4 source archive is being added; its repository source link will be published once the upload is complete. Use the build matching your exact Minecraft version; version-specific builds are not interchangeable. Check [Modrinth versions](https://modrinth.com/mod/carpetfakeplayer/versions) for currently published downloads.
 
 ## Installation
 
