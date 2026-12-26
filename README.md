@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/Downloads-Modrinth-1bd96a?logo=modrinth&logoColor=white" alt="Download on Modrinth">
   <img src="https://img.shields.io/badge/Minecraft-26.1.x%20%7C%2026.2%20%7C%2026.3-3C8527" alt="Minecraft 26.1.x, 26.2 and 26.3">
   <img src="https://img.shields.io/badge/Platform-Paper%20%7C%20Purpur-blue" alt="Paper and Purpur">
-  <img src="https://img.shields.io/badge/License-ARR-red" alt="All Rights Reserved">
+  <img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="MIT License">
 </p>
 
 <p align="center">
@@ -173,6 +173,6 @@ Do not post server addresses, access tokens or private player data.
 
 ## License
 
-**All Rights Reserved (ARR).** Copyright © 2026 ZynAyush.
+MIT License. Copyright © 2026 ZynAyush.
 
-No permission is granted to copy, modify, distribute, sublicense or sell this project without prior written permission, except where a separate written agreement or applicable law permits it. See [LICENSE.txt](LICENSE.txt). Third-party components remain subject to their own licenses and notices.
+See [LICENSE.txt](LICENSE.txt). Third-party components remain subject to their own licenses and notices.
