@@ -1,78 +1,85 @@
-# Carpet Fake Players 1.1.0 — Minecraft 26.4
+## Carpet Fake Players
 
-Server-side fake players for Paper and Purpur 26.4.
+<p align="center">
+  <strong>A server-side fake-player plugin for Paper and Purpur.</strong><br>
+  Spawn and manage bots with configurable ownership, combat actions, persistent inventories, custom skins and player-like physics.
+</p>
 
-Carpet Fake Players creates visible fake players that can interact with the world, hold items, attack, use items, sneak, collide, keep inventory/data, and rejoin at their last saved location.
+<p align="center">
+  <img src="https://img.shields.io/badge/Downloads-Modrinth-1bd96a?logo=modrinth&logoColor=white" alt="Download on Modrinth">
+  <img src="https://img.shields.io/badge/Minecraft-26.1.x%20%7C%2026.2%20%7C%2026.3-3C8527" alt="Minecraft 26.1.x, 26.2 and 26.3">
+  <img src="https://img.shields.io/badge/Platform-Paper%20%7C%20Purpur-blue" alt="Paper and Purpur">
+  <img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="MIT License">
+</p>
 
-## Supported Version
+<p align="center">
+  <a href="https://modrinth.com/mod/carpetfakeplayer"><strong>Download on Modrinth</strong></a> ·
+  <a href="https://github.com/ZynAyush/CarpetFakePlayers">GitHub source</a> ·
+  <a href="https://github.com/ZynAyush/CarpetFakePlayers/issues">Report an issue</a> ·
+  <a href="CHANGELOG.md">Changelog</a>
+</p>
 
-- Minecraft: 26.4.x
-- Server: Paper / Purpur
-- Java: 25
+---
 
-Use the build that matches the server version.
+## Features
+
+- **Fake players** — spawn, inspect, manage and rejoin server-side bots.
+- **Player ownership** — let players control their own bots with configurable limits.
+- **Persistent data** — preserve bot inventories and data according to the configuration.
+- **Combat actions** — run single, continuous or interval-based attacks.
+- **Item usage** — make bots use items with configurable action timing.
+- **Inventory control** — select hotbar slots, manage offhand items and drop items or inventories.
+- **Skins** — set bot skins using player names.
+- **Movement physics** — configure gravity, collision, natural knockback and explosion knockback.
+- **Sneaking** — enable or disable sneaking for individual bots.
+- **Rejoining** — bring bots back after they leave.
+- **Original bots** — create protected original bots and grant or revoke access.
+- **Integrations** — optional LuckPerms support and AuthMe compatibility.
+- **Configuration** — customize bot limits, attributes, hunger exhaustion and messages.
 
 ## Commands
+
+The command root is `/bot`.
 
 ### Bot management
 
 ```text
-/bot help
 /bot spawn [name]
-/bot kill [name]
-/bot kill all
-/bot kill_other <name>
+/bot kill [name|all]
 /bot rejoin [name]
-/bot info [name]
-/bot hotbar [name] <0-8>
-/bot offhand [name] <0-35|clear>
-/bot drop [name]
-/bot dropstack [name]
-/bot dropinv [name]
-/bot sneak [name] [on|off]
-/bot skin [name] <minecraft-username>
+/bot info <name>
+/bot hotbar <name> <0-8>
+/bot offhand <name> <0-35>
+/bot offhand <name> clear
+/bot drop <name>
+/bot dropstack <name>
+/bot dropinv <name>
+/bot sneak <name> on|off
+/bot skin <name> <player>
 /bot reload
 ```
 
-When a player owns exactly one normal bot, `[name]` can be omitted on supported bot-control commands and that bot is targeted automatically.
-
-When the player owns two or more bots, the bot name is required to avoid ambiguity.
-
-`/bot sneak [name]` is a toggle when no state is supplied.
-
-### Attack
+### Combat
 
 ```text
-/bot attack [name]
-/bot attack [name] single
-/bot attack [name] continuously
-/bot attack [name] interval <ticks>
-/bot attack [name] stop
+/bot attack <name>
+/bot attack <name> single
+/bot attack <name> continuously
+/bot attack <name> interval <ticks>
+/bot attack <name> stop
 ```
 
-### Item use
+### Item usage
 
 ```text
-/bot use [name]
-/bot use [name] single
-/bot use [name] continuously
-/bot use [name] interval <ticks>
-/bot use [name] stop
+/bot use <name>
+/bot use <name> single
+/bot use <name> continuously
+/bot use <name> interval <ticks>
+/bot use <name> stop
 ```
 
-### Mining
-
-Mining is an administrator-only action:
-
-```text
-/bot mine [name]
-/bot mine [name] single
-/bot mine [name] continuously
-/bot mine [name] interval <ticks>
-/bot mine [name] stop
-```
-
-Normal bot ownership rules still apply to ordinary bot control. Admin-only commands can target other players' bots.
+Single-action mode is the default for both attack and item usage.
 
 ### Original bots
 
@@ -82,217 +89,90 @@ Normal bot ownership rules still apply to ordinary bot control. Admin-only comma
 /bot original revoke <player>
 ```
 
-## Bot ownership and security
+Command availability may vary by Minecraft target. Check the matching source version before relying on a command.
 
-Normal bots are owned by the player who spawned them.
+## Inventory persistence
 
-A bot can be controlled only by:
+Bot inventories can be preserved when bots die or are removed, depending on the configuration. Inventory preservation supports bot removal and normal bot deaths.
 
-- its owner;
-- a server operator (OP); or
-- an administrator with `bot.admin`.
+## Hunger configuration
 
-Normal permissions such as `bot.player`, `bot.action`, or `bot.use` do not override ownership.
-Knowing another player's bot name is not enough to control it.
+Attack and item-use exhaustion can be configured independently in `config.yml`:
 
-`/bot kill_other <name>` and `/bot kill all` are operator/admin-only.
-
-## Implicit bot targeting
-
-With exactly one owned bot:
-
-```text
-/bot attack
-/bot use
-/bot hotbar 4
-/bot offhand clear
-/bot drop
-/bot dropinv
-/bot sneak
-/bot skin Technoblade
-/bot rejoin
+```yaml
+hunger:
+  attack: true
+  use: true
 ```
 
-With multiple owned bots, specify the bot name:
+Set either option to `false` to disable exhaustion from that action.
 
-```text
-/bot attack BOT_A
-/bot use BOT_B
-/bot hotbar BOT_A 4
-```
+## Permissions
 
-## Skin lookup
+| Permission | Purpose | Default |
+|---|---|---|
+| `bot.*` | Parent permission | false |
+| `bot.player` | Normal controls for owned bots | false |
+| `bot.action` | Attack and item-use actions | false |
+| `bot.admin` | Administrative controls | op |
+| `bot.kill-other` | Remove another player's bot | op |
+| `bot.original` | Create protected original bots | op |
+| `bot.original.grant` | Grant or revoke original-bot access | op |
+| `bot.reload` | Reload plugin configuration | op |
+| `bot.rejoin` | Rejoin the player's own saved bot | false |
+| `bot.use` | Standard owned-bot controls | false |
 
-`/bot skin <name> <minecraft-username>` accepts a public Minecraft username; the account does not need to be online on the server. The server contacts Mojang profile services to retrieve the skin texture, so outbound HTTPS access is required.
+The matching version's `plugin.yml` is the source of truth for available permissions and defaults. Ownership checks still apply.
 
-## Rejoin
+## Compatibility
 
-`/bot rejoin` recreates a saved bot using the same fake-player spawn path as `/bot spawn`, then restores the last saved state.
+| Minecraft version | Server software | Java | Source |
+|---|---|---:|---|
+| 26.1.x | Paper / Purpur | 25 | [26.1 source](Carpet-Fake-Players-26.1-source/) |
+| 26.2.x | Paper / Purpur | 25 | [26.2 source](Carpet-Fake-Players-26.2-source/) |
+| 26.3.x | Paper / Purpur | 25 | [26.3 source](Carpet-Fake-Players-26.3-source/) |
 
-The saved state includes:
-
-- world;
-- X, Y and Z;
-- yaw and pitch;
-- inventory;
-- held slot;
-- persistent bot data.
-
-The saved location is re-applied after the synthetic login so join-handling plugins cannot move the bot away from its last location.
-
-## Inventory
-
-Bot inventory can be preserved on configured bot removal and normal bot death. Saved inventory is restored on a later spawn/rejoin when the stored bot data is available.
-
-## Offhand
-
-Bots support a normal main hand and offhand.
-
-```text
-/bot offhand <slot>
-/bot offhand clear
-```
-
-`<slot>` is `0-35`.
-
-## Sneaking
-
-Sneak is a toggle:
-
-```text
-/bot sneak
-```
-
-Run it again to toggle sneaking off. `on` and `off` can also be supplied explicitly.
-
-## Physics
-
-Bots use server-side entity physics, including gravity, falling, collision, knockback and explosion knockback. Carpet Fake Players avoids continuously forcing position or velocity so normal server physics can operate.
-
-## Prefix, TAB and nametag
-
-Carpet Fake Players has its own bot prefix in `config.yml`:
-
-```yml
-luckperms:
-  hide-prefix: true
-  prefix: "&7&l[&6&lBOT&7&l] "
-```
-
-This Carpet Fake Players prefix is authoritative for the bot's visible name in TAB and above its head.
-
-External LuckPerms rank prefixes and TAB group prefixes are not used for the bot. The bot keeps the Carpet Fake Players-configured prefix, including its formatting such as `&l` for bold text.
-
-Carpet Fake Players does not modify the owner's LuckPerms rank.
-
-TAB is optional. When TAB is installed, Carpet Fake Players uses TAB's API to apply the bot prefix to tablist and nametag formatting after TAB loads the fake player.
-
-## LuckPerms
-
-Broad permission groups:
-
-```text
-bot.*
-bot.player
-bot.action
-```
-
-Individual permissions include:
-
-```text
-bot.admin
-bot.kill-other
-bot.original
-bot.original.grant
-bot.reload
-bot.rejoin
-bot.use
-```
-
-Example:
-
-```text
-/lp group default permission set bot.* false
-/lp group default permission set bot.* true
-```
-
-Permission grants do not bypass bot ownership checks.
-
-## AuthMe
-
-Carpet Fake Players includes AuthMe compatibility for fake players and uses its fake-player metadata/connection handling where available.
-
-## Configuration
-
-Configuration is stored in:
-
-```text
-plugins/CarpetFakePlayers/config.yml
-```
-
-Configuration areas include bot limits, owner timeout, physics, attributes, knockback, hunger/exhaustion, inventory preservation, collision, AuthMe, LuckPerms prefix, rejoin behavior and messages.
+Only these three targets are documented in this repository. Use the build matching your exact Minecraft version; version-specific builds are not interchangeable. Check [Modrinth versions](https://modrinth.com/mod/carpetfakeplayer/versions) for currently published downloads.
 
 ## Installation
 
-1. Download the JAR matching the Minecraft version.
-2. Stop the server.
-3. Put the JAR into `plugins`.
-4. Start the server.
-5. Edit `plugins/CarpetFakePlayers/config.yml` as needed.
+1. Check your Minecraft version and confirm your server runs Paper or Purpur with Java 25.
+2. Download the matching file from [Modrinth](https://modrinth.com/mod/carpetfakeplayer).
+3. Stop the server and make a backup.
+4. Place the plugin JAR in the server's `plugins/` directory.
+5. Start the server and configure the generated `config.yml`.
+6. Grant players only the permissions they need.
 
-## Building
+## Build from source
 
-Requires JDK 25 and network access for Gradle/Paperweight dependency downloads.
+Each Minecraft target has its own Gradle project. Use JDK 25 and build from the matching source directory.
 
-On Windows PowerShell, run from the project directory:
-
+**Windows**
 ```powershell
 .\gradlew.bat clean build
 ```
 
-The plugin JAR is written to `build/libs/`.
-
-From the version directory:
-
-```bat
-.\gradlew.bat clean build
+**Linux / macOS**
+```bash
+./gradlew clean build
 ```
 
-The compiled JAR is placed in:
-
-```text
-build/libs/Carpet-Fake-Players-26.4-1.1.0.jar
-```
-
-## Compatibility notes
-
-The fake player uses an in-memory Netty `EmbeddedChannel` and exposes named `encoder` and `decoder` pipeline handlers so packet/protocol plugins that expect a normal player pipeline can inject safely.
-
-The fake channel does not open a real socket. Its close/disconnect handling is isolated so synthetic fake-player cleanup does not intentionally create repeated `StacklessClosedChannelException` spam.
-
-The NMS implementation is kept under `com.example.bot.nms` and is version-specific to this Minecraft target.
+The output JAR is written to that project's `build/libs/` directory. Build and test each target separately.
 
 ## Reporting issues
 
-Include:
+Report bugs through the [GitHub issue tracker](https://github.com/ZynAyush/CarpetFakePlayers/issues). Include:
 
-```text
-Minecraft version:
-Server software and version:
-Java version:
-Carpet Fake Players version:
-Relevant plugins:
-Full console error:
-Steps to reproduce:
-```
+- Minecraft version and Paper/Purpur build
+- Plugin version and Java version
+- Steps to reproduce the issue
+- Relevant configuration with secrets removed
+- Full relevant console errors or stack traces
 
-Include the complete stack trace whenever possible.
+Do not post server addresses, access tokens or private player data.
 
 ## License
 
-Carpet Fake Players is released under the MIT License.
-## Skin commands (26.4)
+MIT License. Copyright © 2026 ZynAyush.
 
-`/bot skin <bot-name> <minecraft-username>` looks up a public Minecraft account skin through Mojang's profile services. The account does not need to be online on the server. The server needs outbound HTTPS access to Mojang's API and session server. Invalid/nonexistent usernames and lookup failures are reported to the command sender.
-
-Command feedback no longer adds a `[Bot]` prefix to every line. The separately configured fake-player join/leave messages retain their `[BOT]` prefix.
+See [LICENSE.txt](LICENSE.txt). Third-party components remain subject to their own licenses and notices.
