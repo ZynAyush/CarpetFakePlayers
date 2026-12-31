@@ -1,4 +1,4 @@
-package com.example.bot.nms;
+package dev.zynayush.carpetfakeplayers.nms;
 
 import com.google.common.collect.ImmutableMultimap;
 import com.mojang.authlib.GameProfile;

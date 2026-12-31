@@ -3,7 +3,7 @@ plugins {
     id 'io.papermc.paperweight.userdev' version '2.0.0-beta.24'
 }
 
-group = 'com.example.bot'
+group = 'dev.zynayush.carpetfakeplayers'
 version = '1.1.0'
 
 tasks.jar {

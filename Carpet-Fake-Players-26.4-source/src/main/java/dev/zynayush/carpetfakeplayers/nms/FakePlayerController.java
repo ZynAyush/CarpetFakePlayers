@@ -1,4 +1,4 @@
-package com.example.bot.nms;
+package dev.zynayush.carpetfakeplayers.nms;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;

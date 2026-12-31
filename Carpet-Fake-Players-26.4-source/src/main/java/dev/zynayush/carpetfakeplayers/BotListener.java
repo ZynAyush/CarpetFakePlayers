@@ -1,8 +1,8 @@
-package com.example.bot;
+package dev.zynayush.carpetfakeplayers;
 
-import com.example.bot.bot.Bot;
-import com.example.bot.bot.BotManager;
-import com.example.bot.config.BotConfig;
+import dev.zynayush.carpetfakeplayers.bot.Bot;
+import dev.zynayush.carpetfakeplayers.bot.BotManager;
+import dev.zynayush.carpetfakeplayers.config.BotConfig;
 import org.bukkit.Bukkit;
 import org.bukkit.entity.Entity;
 import org.bukkit.entity.Player;

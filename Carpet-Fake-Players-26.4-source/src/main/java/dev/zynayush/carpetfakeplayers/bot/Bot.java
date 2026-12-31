@@ -1,4 +1,4 @@
-package com.example.bot.bot;
+package dev.zynayush.carpetfakeplayers.bot;
 
 import org.bukkit.entity.Player;
 

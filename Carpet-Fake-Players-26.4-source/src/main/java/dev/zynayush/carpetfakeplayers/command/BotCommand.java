@@ -1,16 +1,16 @@
-package com.example.bot.command;
+package dev.zynayush.carpetfakeplayers.command;
 
-import com.example.bot.BotPlugin;
-import com.example.bot.bot.Bot;
-import com.example.bot.bot.BotInventory;
-import com.example.bot.bot.BotAttack;
-import com.example.bot.bot.BotManager;
-import com.example.bot.bot.BotMine;
-import com.example.bot.bot.BotUse;
-import com.example.bot.config.BotConfig;
-import com.example.bot.nms.FakePlayerController;
-import com.example.bot.util.MessageUtil;
-import com.example.bot.util.SkinTextureFetcher;
+import dev.zynayush.carpetfakeplayers.BotPlugin;
+import dev.zynayush.carpetfakeplayers.bot.Bot;
+import dev.zynayush.carpetfakeplayers.bot.BotInventory;
+import dev.zynayush.carpetfakeplayers.bot.BotAttack;
+import dev.zynayush.carpetfakeplayers.bot.BotManager;
+import dev.zynayush.carpetfakeplayers.bot.BotMine;
+import dev.zynayush.carpetfakeplayers.bot.BotUse;
+import dev.zynayush.carpetfakeplayers.config.BotConfig;
+import dev.zynayush.carpetfakeplayers.nms.FakePlayerController;
+import dev.zynayush.carpetfakeplayers.util.MessageUtil;
+import dev.zynayush.carpetfakeplayers.util.SkinTextureFetcher;
 import org.bukkit.Bukkit;
 import org.bukkit.Location;
 import org.bukkit.Material;
@@ -473,8 +473,8 @@ public final class BotCommand implements CommandExecutor, TabCompleter {
         // the command remains forgiving without changing tab completion.
         if (isContinuousMode(mode)) {
             BotUse.stop(bot);
-            bot.startRepeatingAction(com.example.bot.bot.BotAction.ATTACK,
-                    com.example.bot.bot.BotActionMode.CONTINUOUS, 1);
+            bot.startRepeatingAction(dev.zynayush.carpetfakeplayers.bot.BotAction.ATTACK,
+                    dev.zynayush.carpetfakeplayers.bot.BotActionMode.CONTINUOUS, 1);
             MessageUtil.success(sender, bot.getName() + " will attack continuously.");
             return;
         }
@@ -487,8 +487,8 @@ public final class BotCommand implements CommandExecutor, TabCompleter {
             int ticks = Integer.parseInt(args[3]);
             if (ticks < 1) throw new NumberFormatException("interval must be at least 1 tick");
             BotUse.stop(bot);
-            bot.startRepeatingAction(com.example.bot.bot.BotAction.ATTACK,
-                    com.example.bot.bot.BotActionMode.INTERVAL, ticks);
+            bot.startRepeatingAction(dev.zynayush.carpetfakeplayers.bot.BotAction.ATTACK,
+                    dev.zynayush.carpetfakeplayers.bot.BotActionMode.INTERVAL, ticks);
             MessageUtil.success(sender, bot.getName() + " will attack every " + ticks + " tick(s).");
             return;
         }
@@ -525,8 +525,8 @@ public final class BotCommand implements CommandExecutor, TabCompleter {
 
         if (isContinuousMode(mode)) {
             BotUse.stop(bot);
-            bot.startRepeatingAction(com.example.bot.bot.BotAction.USE,
-                    com.example.bot.bot.BotActionMode.CONTINUOUS, 1);
+            bot.startRepeatingAction(dev.zynayush.carpetfakeplayers.bot.BotAction.USE,
+                    dev.zynayush.carpetfakeplayers.bot.BotActionMode.CONTINUOUS, 1);
             MessageUtil.success(sender, bot.getName() + " will use its held item continuously.");
             return;
         }
@@ -539,8 +539,8 @@ public final class BotCommand implements CommandExecutor, TabCompleter {
             int ticks = Integer.parseInt(args[3]);
             if (ticks < 1) throw new NumberFormatException("interval must be at least 1 tick");
             BotUse.stop(bot);
-            bot.startRepeatingAction(com.example.bot.bot.BotAction.USE,
-                    com.example.bot.bot.BotActionMode.INTERVAL, ticks);
+            bot.startRepeatingAction(dev.zynayush.carpetfakeplayers.bot.BotAction.USE,
+                    dev.zynayush.carpetfakeplayers.bot.BotActionMode.INTERVAL, ticks);
             MessageUtil.success(sender, bot.getName() + " will use its held item every " + ticks + " tick(s).");
             return;
         }
@@ -682,7 +682,7 @@ public final class BotCommand implements CommandExecutor, TabCompleter {
         }
         if (isContinuousMode(mode)) {
             BotUse.stop(bot);
-            bot.startRepeatingAction(com.example.bot.bot.BotAction.MINE, com.example.bot.bot.BotActionMode.CONTINUOUS, 1);
+            bot.startRepeatingAction(dev.zynayush.carpetfakeplayers.bot.BotAction.MINE, dev.zynayush.carpetfakeplayers.bot.BotActionMode.CONTINUOUS, 1);
             MessageUtil.success(sender, bot.getName() + " will mine continuously.");
             return;
         }
@@ -694,7 +694,7 @@ public final class BotCommand implements CommandExecutor, TabCompleter {
             int ticks = Integer.parseInt(args[3]);
             if (ticks < 1) throw new NumberFormatException("interval must be at least 1 tick");
             BotUse.stop(bot);
-            bot.startRepeatingAction(com.example.bot.bot.BotAction.MINE, com.example.bot.bot.BotActionMode.INTERVAL, ticks);
+            bot.startRepeatingAction(dev.zynayush.carpetfakeplayers.bot.BotAction.MINE, dev.zynayush.carpetfakeplayers.bot.BotActionMode.INTERVAL, ticks);
             MessageUtil.success(sender, bot.getName() + " will mine every " + ticks + " tick(s).");
             return;
         }

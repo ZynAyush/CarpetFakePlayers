@@ -1,4 +1,4 @@
-package com.example.bot.config;
+package dev.zynayush.carpetfakeplayers.config;
 
 import org.bukkit.GameMode;
 import org.bukkit.configuration.file.FileConfiguration;

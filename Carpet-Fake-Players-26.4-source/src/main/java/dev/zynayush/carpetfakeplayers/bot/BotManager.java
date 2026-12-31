@@ -1,11 +1,11 @@
-package com.example.bot.bot;
+package dev.zynayush.carpetfakeplayers.bot;
 
 import com.mojang.authlib.properties.PropertyMap;
-import com.example.bot.BotPlugin;
-import com.example.bot.config.BotConfig;
-import com.example.bot.nms.FakePlayerFactory;
-import com.example.bot.storage.BotStorage;
-import com.example.bot.util.LuckPermsBridge;
+import dev.zynayush.carpetfakeplayers.BotPlugin;
+import dev.zynayush.carpetfakeplayers.config.BotConfig;
+import dev.zynayush.carpetfakeplayers.nms.FakePlayerFactory;
+import dev.zynayush.carpetfakeplayers.storage.BotStorage;
+import dev.zynayush.carpetfakeplayers.util.LuckPermsBridge;
 import org.bukkit.Bukkit;
 import org.bukkit.Location;
 import org.bukkit.entity.Player;
@@ -68,13 +68,13 @@ public class BotManager {
         pickupTask = null;
         autosaveTask = null;
         setupCollisionTeam();
-        com.example.bot.nms.FakePlayerFactory.setPhysicsEnabled(config.isPhysicsEnabled());
-        com.example.bot.nms.FakePlayerFactory.setAuthMeBypassEnabled(config.isAuthMeBypassEnabled());
+        dev.zynayush.carpetfakeplayers.nms.FakePlayerFactory.setPhysicsEnabled(config.isPhysicsEnabled());
+        dev.zynayush.carpetfakeplayers.nms.FakePlayerFactory.setAuthMeBypassEnabled(config.isAuthMeBypassEnabled());
         if (config.isEnabled()) {
             for (Bot bot : bots.values()) {
                 if (bot.getEntity() != null && bot.getEntity().isValid()) {
                     applySpawnSettings(bot.getEntity());
-                    if (config.isHandSyncEnabled()) com.example.bot.nms.FakePlayerController.syncHeldItem(bot.getEntity());
+                    if (config.isHandSyncEnabled()) dev.zynayush.carpetfakeplayers.nms.FakePlayerController.syncHeldItem(bot.getEntity());
                 }
             }
         }
@@ -166,7 +166,7 @@ public class BotManager {
             }
 
             if (config.isHandSyncEnabled()) {
-                com.example.bot.nms.FakePlayerController.syncHeldItem(entity);
+                dev.zynayush.carpetfakeplayers.nms.FakePlayerController.syncHeldItem(entity);
             }
             if (keptInventory != null) {
                 // Persist removal of the one-shot kept inventory immediately so a
@@ -225,7 +225,7 @@ public class BotManager {
             entity.getInventory().setHeldItemSlot(saved.heldSlot);
         }
         if (config.isHandSyncEnabled()) {
-            com.example.bot.nms.FakePlayerController.syncHeldItem(entity);
+            dev.zynayush.carpetfakeplayers.nms.FakePlayerController.syncHeldItem(entity);
         }
     }
 
@@ -615,7 +615,7 @@ public class BotManager {
                     applyCollisionTeam(bot.getEntity());
                 }
                 if (config.isHandSyncEnabled()) {
-                    com.example.bot.nms.FakePlayerController.syncHeldItem(bot.getEntity());
+                    dev.zynayush.carpetfakeplayers.nms.FakePlayerController.syncHeldItem(bot.getEntity());
                 }
             } catch (Throwable ex) {
                 if (config.isDebug()) {
@@ -708,7 +708,7 @@ public class BotManager {
 
             // ServerPlayer can recompute its pose from the stored input state.
             if (bot.isSneaking()) {
-                com.example.bot.nms.FakePlayerController.setSneaking(
+                dev.zynayush.carpetfakeplayers.nms.FakePlayerController.setSneaking(
                         bot.getEntity(), true, config.isForceSneakPose(), config.isFixedSneakPose());
             }
         }
@@ -846,7 +846,7 @@ public class BotManager {
             bot.setEntity(replacement);
             applyCollisionTeam(replacement);
             if (config.isHandSyncEnabled()) {
-                com.example.bot.nms.FakePlayerController.syncHeldItem(replacement);
+                dev.zynayush.carpetfakeplayers.nms.FakePlayerController.syncHeldItem(replacement);
             }
             if (bot.isPersistent()) saveAllPersistent();
             return true;
@@ -873,7 +873,7 @@ public class BotManager {
                 bot.setEntity(rollback);
                 applyCollisionTeam(rollback);
                 if (config.isHandSyncEnabled()) {
-                    com.example.bot.nms.FakePlayerController.syncHeldItem(rollback);
+                    dev.zynayush.carpetfakeplayers.nms.FakePlayerController.syncHeldItem(rollback);
                 }
             } catch (RuntimeException | Error rollbackFailure) {
                 plugin.getLogger().severe("Could not restore bot '" + bot.getName()

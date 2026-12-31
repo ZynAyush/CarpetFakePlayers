@@ -270,7 +270,7 @@ The fake player uses an in-memory Netty `EmbeddedChannel` and exposes named `enc
 
 The fake channel does not open a real socket. Its close/disconnect handling is isolated so synthetic fake-player cleanup does not intentionally create repeated `StacklessClosedChannelException` spam.
 
-The NMS implementation is kept under `com.example.bot.nms` and is version-specific to this Minecraft target.
+The NMS implementation is kept under `dev.zynayush.carpetfakeplayers.nms` and is version-specific to this Minecraft target.
 
 ## Reporting issues
 

@@ -1,6 +1,6 @@
 name: CarpetFakePlayers
 version: '${version}'
-main: com.example.bot.BotPlugin
+main: dev.zynayush.carpetfakeplayers.BotPlugin
 api-version: '26.4'
 description: Server-side fake players for Paper/Purpur 26.4.
 softdepend: [LuckPerms, AuthMe, TAB, ProtocolLib]

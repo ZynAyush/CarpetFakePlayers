@@ -1,4 +1,4 @@
-package com.example.bot.util;
+package dev.zynayush.carpetfakeplayers.util;
 
 import com.google.common.collect.HashMultimap;
 import com.google.common.collect.Multimap;

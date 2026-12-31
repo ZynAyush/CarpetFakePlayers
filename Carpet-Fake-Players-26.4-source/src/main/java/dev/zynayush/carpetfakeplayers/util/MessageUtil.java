@@ -1,6 +1,6 @@
-package com.example.bot.util;
+package dev.zynayush.carpetfakeplayers.util;
 
-import com.example.bot.BotPlugin;
+import dev.zynayush.carpetfakeplayers.BotPlugin;
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.serializer.legacy.LegacyComponentSerializer;
 import org.bukkit.command.CommandSender;

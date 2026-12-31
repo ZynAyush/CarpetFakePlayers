@@ -1,7 +1,7 @@
-package com.example.bot.bot;
+package dev.zynayush.carpetfakeplayers.bot;
 
-import com.example.bot.config.BotConfig;
-import com.example.bot.nms.FakePlayerController;
+import dev.zynayush.carpetfakeplayers.config.BotConfig;
+import dev.zynayush.carpetfakeplayers.nms.FakePlayerController;
 import org.bukkit.entity.Player;
 
 /** Server-side equivalent of a real player's right-click/use input. */

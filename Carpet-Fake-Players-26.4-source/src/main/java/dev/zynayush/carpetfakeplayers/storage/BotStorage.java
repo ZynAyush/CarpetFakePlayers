@@ -1,4 +1,4 @@
-package com.example.bot.storage;
+package dev.zynayush.carpetfakeplayers.storage;
 
 import org.bukkit.Bukkit;
 import org.bukkit.Location;

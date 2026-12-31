@@ -1,9 +1,9 @@
-package com.example.bot;
+package dev.zynayush.carpetfakeplayers;
 
-import com.example.bot.bot.BotManager;
-import com.example.bot.command.BotCommand;
-import com.example.bot.config.BotConfig;
-import com.example.bot.storage.BotStorage;
+import dev.zynayush.carpetfakeplayers.bot.BotManager;
+import dev.zynayush.carpetfakeplayers.command.BotCommand;
+import dev.zynayush.carpetfakeplayers.config.BotConfig;
+import dev.zynayush.carpetfakeplayers.storage.BotStorage;
 
 import org.bukkit.plugin.java.JavaPlugin;
 
