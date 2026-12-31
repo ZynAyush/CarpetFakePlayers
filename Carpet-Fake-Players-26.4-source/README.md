@@ -1,4 +1,4 @@
-# Carpet Fake Players 1.1.0 — Minecraft 26.4
+# Carpet Fake Player 1.0 — Minecraft 26.4
 
 Server-side fake players for Paper and Purpur 26.4.
 
@@ -261,7 +261,7 @@ From the version directory:
 The compiled JAR is placed in:
 
 ```text
-build/libs/Carpet-Fake-Players-26.4-1.1.0.jar
+build/libs/Carpet-Fake-Player-26.4-1.0.jar
 ```
 
 ## Compatibility notes
