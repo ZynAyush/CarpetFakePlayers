@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://modrinth.com/mod/carpetfakeplayer"><strong>Download on Modrinth</strong></a> ·
+  <a href="https://modrinth.com/plugin/carpetfakeplayer"><strong>Download on Modrinth</strong></a> ·
   <a href="https://github.com/ZynAyush/CarpetFakePlayers">GitHub source</a> ·
   <a href="https://github.com/ZynAyush/CarpetFakePlayers/issues">Report an issue</a> ·
   <a href="CHANGELOG.md">Changelog</a>
@@ -133,7 +133,7 @@ The matching version's `plugin.yml` is the source of truth for available permiss
 | 26.3.x | Paper / Purpur | 25 | [26.3 source](Carpet-Fake-Players-26.3-source/) |
 | 26.4 / 26.4.1 | Paper / Purpur | 25 | [26.4 source](Carpet-Fake-Players-26.4-source/) |
 
-These four target lines are documented in this repository. Use the build matching your exact Minecraft version; version-specific builds are not interchangeable. Check [Modrinth versions](https://modrinth.com/mod/carpetfakeplayer/versions) for currently published downloads.
+These four target lines are documented in this repository. Use the build matching your exact Minecraft version; version-specific builds are not interchangeable. Check [Modrinth versions](https://modrinth.com/plugin/carpetfakeplayer/versions) for currently published downloads.
 
 ## Installation
 
