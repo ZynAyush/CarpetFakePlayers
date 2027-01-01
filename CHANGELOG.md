@@ -4,9 +4,9 @@
 
 - Fixed skin changing and persistent-skin issues.
 - Published for Paper and Purpur; Java 25.
-- [Modrinth release]( https://modrinth.com/plugin/carpetfakeplayer/version/juxu9NXe )
+- [Modrinth release](https://modrinth.com/plugin/carpetfakeplayer/version/juxu9NXe)
 
-Notable user-facing changes are recorded here. Check [Modrinth versions](https://modrinth.com/mod/carpetfakeplayer/versions) for published files and version-specific metadata.
+Notable user-facing changes are recorded here. Check [Modrinth versions](https://modrinth.com/plugin/carpetfakeplayer/versions) for published files and version-specific metadata.
 
 ## 2.2 — Minecraft 26.3
 
@@ -18,4 +18,4 @@ Notable user-facing changes are recorded here. Check [Modrinth versions](https:/
 
 ## Earlier versions
 
-- See the [Modrinth version history](https://modrinth.com/mod/carpetfakeplayer/versions).
+- See the [Modrinth version history](https://modrinth.com/plugin/carpetfakeplayer/versions).
