@@ -2,7 +2,9 @@
 
 ## 2.1.0 — Minecraft 26.4 / 26.4.1 (Beta)
 
-- Fixed skin changing and persistent-skin issues.
+- Fixed skin-refresh quit handling so intentional fake-player replacement is not treated as a real departure or scheduled for retirement.
+- Expanded `/bot help` with the full command list, spawn options, optional bot targeting, skin lookup and admin-only command notes.
+- Updated the README command reference to match the implemented syntax.
 - Published for Paper and Purpur; Java 25.
 - [Modrinth release](https://modrinth.com/plugin/carpetfakeplayer/version/juxu9NXe)
 
