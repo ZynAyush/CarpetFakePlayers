@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.1.0 — Minecraft 26.4 / 26.4.1 (Beta)
+
+- Fixed skin changing and persistent-skin issues.
+- Published for Paper and Purpur; Java 25.
+- [Modrinth release]( https://modrinth.com/plugin/carpetfakeplayer/version/juxu9NXe )
+
 Notable user-facing changes are recorded here. Check [Modrinth versions](https://modrinth.com/mod/carpetfakeplayer/versions) for published files and version-specific metadata.
 
 ## 2.2 — Minecraft 26.3
