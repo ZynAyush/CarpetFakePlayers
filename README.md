@@ -7,7 +7,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Downloads-Modrinth-1bd96a?logo=modrinth&logoColor=white" alt="Download on Modrinth">
-  <img src="https://img.shields.io/badge/Minecraft-26.1.x%20%7C%2026.2%20%7C%2026.3%20%7C%2026.4-3C8527" alt="Minecraft 26.1.x, 26.2, 26.3 and 26.4">
+  <img src="https://img.shields.io/badge/Minecraft-26.1.x%20%7C%2026.2%20%7C%2026.3%20%7C%2026.4.1-3C8527" alt="Minecraft 26.1.x, 26.2, 26.3 and 26.4">
   <img src="https://img.shields.io/badge/Platform-Paper%20%7C%20Purpur-blue" alt="Paper and Purpur">
   <img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="MIT License">
 </p>
@@ -29,7 +29,7 @@
 - **Combat actions** — run single, continuous or interval-based attacks.
 - **Item usage** — make bots use items with configurable action timing.
 - **Inventory control** — select hotbar slots, manage offhand items and drop items or inventories.
-- **Skins** — set bot skins using player names.
+- **Skins** — set custom bot skins using player names; changed skins persist across bot deaths and rejoins.
 - **Movement physics** — configure gravity, collision, natural knockback and explosion knockback.
 - **Sneaking** — enable or disable sneaking for individual bots.
 - **Rejoining** — bring bots back after they leave.
@@ -131,14 +131,14 @@ The matching version's `plugin.yml` is the source of truth for available permiss
 | 26.1.x | Paper / Purpur | 25 | [26.1 source](Carpet-Fake-Players-26.1-source/) |
 | 26.2.x | Paper / Purpur | 25 | [26.2 source](Carpet-Fake-Players-26.2-source/) |
 | 26.3.x | Paper / Purpur | 25 | [26.3 source](Carpet-Fake-Players-26.3-source/) |
-| 26.4.x | Paper / Purpur | 25 | [26.4 source](Carpet-Fake-Players-26.4-source/) |
+| 26.4 / 26.4.1 | Paper / Purpur | 25 | [26.4 source](Carpet-Fake-Players-26.4-source/) |
 
 These four target lines are documented in this repository. Use the build matching your exact Minecraft version; version-specific builds are not interchangeable. Check [Modrinth versions](https://modrinth.com/mod/carpetfakeplayer/versions) for currently published downloads.
 
 ## Installation
 
 1. Check your Minecraft version and confirm your server runs Paper or Purpur with Java 25.
-2. Download the matching file from [Modrinth](https://modrinth.com/mod/carpetfakeplayer).
+2. Download the matching file from [Modrinth](https://modrinth.com/plugin/carpetfakeplayer). The latest 26.4.1 build is [2.1.0 (Beta)](https://modrinth.com/plugin/carpetfakeplayer/version/juxu9NXe).
 3. Stop the server and make a backup.
 4. Place the plugin JAR in the server's `plugins/` directory.
 5. Start the server and configure the generated `config.yml`.
