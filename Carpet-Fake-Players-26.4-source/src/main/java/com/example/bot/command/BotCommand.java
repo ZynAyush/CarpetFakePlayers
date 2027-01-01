@@ -97,24 +97,27 @@ public final class BotCommand implements CommandExecutor, TabCompleter {
     }
 
     private void handleHelp(CommandSender sender) {
-        MessageUtil.info(sender, "&6&lCarpet Fake Players &7— Commands");
-        MessageUtil.info(sender, "&e/bot spawn [name] [at <x> <y> <z>] [persistent] &7- Spawn a bot");
-        MessageUtil.info(sender, "&e/bot original spawn <name> &7- Spawn an original bot");
-        MessageUtil.info(sender, "&e/bot original grant|revoke <player> &7- Manage original-bot permission");
-        MessageUtil.info(sender, "&e/bot kill [name|all] &7- Remove your bot(s); all requires admin");
-        MessageUtil.info(sender, "&e/bot kill_other <name> &7- Remove another player's bot");
-        MessageUtil.info(sender, "&e/bot rejoin [name] &7- Rejoin a saved bot");
-        MessageUtil.info(sender, "&e/bot info <name> &7- Show bot information");
-        MessageUtil.info(sender, "&e/bot attack <name> [single|continuously|interval <ticks>|stop] &7- Control attacks");
-        MessageUtil.info(sender, "&e/bot use <name> [single|continuously|interval <ticks>|stop] &7- Control item use");
-        MessageUtil.info(sender, "&e/bot mine <name> [single|continuously|interval <ticks>|stop] &7- Control mining");
-        MessageUtil.info(sender, "&e/bot hotbar <name> <0-8> &7- Select hotbar slot");
-        MessageUtil.info(sender, "&e/bot offhand <name> <0-35|clear> &7- Set or clear offhand slot");
-        MessageUtil.info(sender, "&e/bot drop|dropstack|dropinv <name> [item] &7- Drop held item, stack or inventory");
-        MessageUtil.info(sender, "&e/bot sneak <name> <on|off> &7- Toggle sneaking");
-        MessageUtil.info(sender, "&e/bot skin <name> <minecraft-username> &7- Change bot skin");
-        MessageUtil.info(sender, "&e/bot reload &7- Reload configuration");
-        MessageUtil.info(sender, "&7Some commands require additional permissions. Use tab-completion for arguments.");
+        MessageUtil.info(sender, "&6&lCarpet Fake Players &7— Help");
+        MessageUtil.info(sender, "&e/bot spawn [name] [at <x> <y> <z>] [in <world>] [facing <yaw> <pitch>] [persistent] &7- Spawn");
+        MessageUtil.info(sender, "&e/bot kill [name|all] &7- Remove your bot; all is admin-only");
+        MessageUtil.info(sender, "&e/bot kill_other <name> &7- Admin: remove another player's bot");
+        MessageUtil.info(sender, "&e/bot rejoin [name] &7- Restore a saved bot");
+        MessageUtil.info(sender, "&e/bot info [name] &7- Show bot details");
+        MessageUtil.info(sender, "&e/bot attack [name] [single|continuously|interval <ticks>|stop] &7- Attack");
+        MessageUtil.info(sender, "&e/bot use [name] [single|continuously|interval <ticks>|stop] &7- Use held item");
+        MessageUtil.info(sender, "&e/bot mine [name] [single|continuously|interval <ticks>|stop] &7- Admin mining");
+        MessageUtil.info(sender, "&e/bot hotbar [name] <0-8> &7- Select hotbar slot");
+        MessageUtil.info(sender, "&e/bot offhand [name] <0-35|clear> &7- Set or clear offhand");
+        MessageUtil.info(sender, "&e/bot drop [name] &7- Drop one held item");
+        MessageUtil.info(sender, "&e/bot dropstack [name] [item] &7- Drop held stack or an item stack");
+        MessageUtil.info(sender, "&e/bot dropinv [name] &7- Drop the bot's inventory");
+        MessageUtil.info(sender, "&e/bot sneak [name] [on|off] &7- Toggle sneaking");
+        MessageUtil.info(sender, "&e/bot skin [name] <minecraft-username> &7- Apply a public Mojang skin");
+        MessageUtil.info(sender, "&e/bot original spawn <name> &7- Admin: spawn protected original bot");
+        MessageUtil.info(sender, "&e/bot original grant|revoke <player> &7- Admin: manage original-bot access");
+        MessageUtil.info(sender, "&e/bot reload &7- Admin: reload configuration");
+        MessageUtil.info(sender, "&7The [name] argument can be omitted when you own exactly one bot.");
+        MessageUtil.info(sender, "&7Use a bot name when you own multiple bots. Some commands require admin permissions.");
     }
 
     private void handleOriginal(CommandSender sender, String[] args) {
