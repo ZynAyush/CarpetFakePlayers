@@ -39,57 +39,31 @@
 
 ## Commands
 
-The command root is `/bot`.
-
-### Bot management
+Run `/bot help` in-game for the complete command list.
 
 ```text
-/bot spawn [name]
+/bot spawn [name] [at <x> <y> <z>] [in <world>] [facing <yaw> <pitch>] [persistent]
 /bot kill [name|all]
+/bot kill_other <name>
 /bot rejoin [name]
-/bot info <name>
-/bot hotbar <name> <0-8>
-/bot offhand <name> <0-35>
-/bot offhand <name> clear
-/bot drop <name>
-/bot dropstack <name>
-/bot dropinv <name>
-/bot sneak <name> on|off
-/bot skin <name> <player>
-/bot reload
-```
-
-### Combat
-
-```text
-/bot attack <name>
-/bot attack <name> single
-/bot attack <name> continuously
-/bot attack <name> interval <ticks>
-/bot attack <name> stop
-```
-
-### Item usage
-
-```text
-/bot use <name>
-/bot use <name> single
-/bot use <name> continuously
-/bot use <name> interval <ticks>
-/bot use <name> stop
-```
-
-Single-action mode is the default for both attack and item usage.
-
-### Original bots
-
-```text
+/bot info [name]
+/bot attack [name] [single|continuously|interval <ticks>|stop]
+/bot use [name] [single|continuously|interval <ticks>|stop]
+/bot mine [name] [single|continuously|interval <ticks>|stop]
+/bot hotbar [name] <0-8>
+/bot offhand [name] <0-35|clear>
+/bot drop [name]
+/bot dropstack [name] [item]
+/bot dropinv [name]
+/bot sneak [name] [on|off]
+/bot skin [name] <minecraft-username>
 /bot original spawn <name>
 /bot original grant <player>
 /bot original revoke <player>
+/bot reload
 ```
 
-Command availability may vary by Minecraft target. Check the matching source version before relying on a command.
+When you own exactly one normal bot, the `[name]` argument can be omitted on supported bot-control commands. Specify a name when you own multiple bots. `/bot kill all`, `/bot kill_other`, `/bot mine`, and `/bot reload` are administrator-only. Skin lookup accepts a public Minecraft username even when that account is not online on the server.
 
 ## Inventory persistence
 
